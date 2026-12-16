@@ -392,7 +392,12 @@ impl<'m> Finder<'_, 'm> {
         if count > 0 {
             defense_centroid = resource_centroid / count;
         }
-        for geyser in base.geysers() {
+        // The neutral unit order of BWAPI is an unordered_set and varies
+        // between runs in C++, while the sequential halving below is
+        // order-sensitive: sorted geysers give a deterministic centroid.
+        let mut geysers: Vec<_> = base.geysers().collect();
+        geysers.sort_by_key(|geyser| geyser.top_left());
+        for geyser in geysers {
             defense_centroid = (defense_centroid + geyser.position()) / 2;
             resource_centroid = resource_centroid + geyser.position();
             count += 1;
