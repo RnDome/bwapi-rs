@@ -621,7 +621,8 @@ impl Work {
             }
         }
         // The order of equal altitudes matters: it decides which sea side mini
-        // tile marks a mini tile, and so when that one is dropped.
+        // tile marks a mini tile, and so when that one is dropped. As MSVC
+        // orders them: the C++ reference bots are built with Visual Studio.
         stdsort::sort(&mut deltas, |a, b| a.1 < b.1);
 
         // 2) The sea side mini tiles, and the mini tiles around the map.
@@ -804,8 +805,8 @@ impl Work {
         self.set_area_id_in_tiles();
     }
 
-    /// The mini tiles without an area, by descending altitude; equal altitudes
-    /// in the order `std::sort` of libstdc++ leaves them.
+    /// The mini tiles without an area, by descending altitude; equal
+    /// altitudes in the order `std::sort` of the MSVC STL leaves them.
     fn sort_mini_tiles(&self) -> Vec<WalkPosition> {
         let mut result = Vec::new();
         for y in 0..self.walk_size.y {

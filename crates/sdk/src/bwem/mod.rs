@@ -24,12 +24,12 @@
 //!   on Sparkle 1.1);
 //! - `ChokePoint::width` is added: BWEB calls it from a fork of BWEM.
 //!
-//! The results are those of BWEM-community built with GCC: where it sorts with
-//! `std::sort`, the port sorts as libstdc++ does, since the order of equal
-//! altitudes changes altitudes and areas. On every map of the tests of
-//! BWEM-community the port gives the same altitudes, areas, choke points,
-//! distances and bases as the C++ code on OpenBW. BWEM built with MSVC sorts
-//! otherwise and may give other areas.
+//! The results are those of BWEM-community built with MSVC: where it sorts
+//! with `std::sort`, the port sorts as the MSVC STL does (see
+//! `stdsort::msvc`), since the order of equal altitudes changes altitudes and
+//! areas. The C++ reference bots of this workspace (Microwave among them) are
+//! built with Visual Studio, so this is the ordering to match. BWEM built
+//! with GCC sorts otherwise and may give other areas.
 //!
 //! Kept as in C++, though they look like mistakes:
 //! - a mineral or geyser goes to the area with the greatest id among the areas

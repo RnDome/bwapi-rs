@@ -1,123 +1,54 @@
-//! `std::sort` and the heap functions as libstdc++ implements them (GCC 11,
-//! `bits/stl_algo.h` and `bits/stl_heap.h`): introsort with the median of three,
-//! insertion sort of runs up to 16 elements and heap sort past the depth limit.
+//! `std::sort` and the heap functions as the MSVC STL implements them
+//! (VS2022, 14.39.33519, `<algorithm>`): introsort with Tukey's ninther
+//! median guess, a fat partition, insertion sort of runs up to 32 elements
+//! and heap sort past the ideal counter.
 //!
-//! They are not stable, and the results of the originals depend on the order
-//! they leave equal elements in: BWEM's altitudes (through the bookkeeping of
-//! the sea side mini tiles) and areas (through the order mini tiles are added),
-//! the paths of BWEB's A* and JPS (through the order of equal costs in their
-//! open lists). The port orders exactly as the originals built with GCC do, so
-//! it can be checked against them; the order is the same on every platform the
-//! port runs on.
+//! They are not stable, and the order they leave equal elements in decides
+//! what BWEM computes: the altitudes (through the bookkeeping of the sea
+//! side mini tiles), the areas (through the order mini tiles are added),
+//! the choke points (through the order of the frontier), and so the paths
+//! of BWEB's A* and JPS. The C++ reference bots of this workspace are
+//! built with Visual Studio, so the port orders exactly as the MSVC STL
+//! does; `tests/data/msvc_sort_reference.txt` holds the permutations the
+//! compiler itself produced for the same inputs.
 
-/// Sorts `v` by `less`, leaving equal elements where libstdc++ leaves them.
+/// `_ISORT_MAX`: insertion sort below this many elements.
+const ISORT_MAX: usize = 32;
+
+/// Sorts `v` by `less`, leaving equal elements where the MSVC STL leaves
+/// them. A port of `sort` and `_Sort_unchecked`.
 pub(crate) fn sort<T: Copy>(v: &mut [T], mut less: impl FnMut(&T, &T) -> bool) {
-    if v.is_empty() {
-        return;
-    }
-    let depth_limit = 2 * lg(v.len());
-    introsort_loop(v, 0, v.len(), depth_limit, &mut less);
-    final_insertion_sort(v, &mut less);
+    sort_unchecked(v, v.len() as isize, &mut less);
 }
 
-/// Insertion sort below this many elements.
-const THRESHOLD: usize = 16;
-
-/// `std::__lg`: the floor of the base 2 logarithm of `n > 0`.
-fn lg(n: usize) -> usize {
-    (usize::BITS - 1 - n.leading_zeros()) as usize
-}
-
-fn introsort_loop<T: Copy>(
-    v: &mut [T],
-    first: usize,
-    mut last: usize,
-    mut depth_limit: usize,
-    less: &mut impl FnMut(&T, &T) -> bool,
-) {
-    while last - first > THRESHOLD {
-        if depth_limit == 0 {
+/// `_Sort_unchecked`.
+fn sort_unchecked<T: Copy>(v: &mut [T], mut ideal: isize, less: &mut impl FnMut(&T, &T) -> bool) {
+    let mut first = 0usize;
+    let mut last = v.len();
+    loop {
+        if last - first <= ISORT_MAX {
+            insertion_sort(v, first, last, less);
+            return;
+        }
+        if ideal <= 0 {
             heap_sort(&mut v[first..last], less);
             return;
         }
-        depth_limit -= 1;
-        let cut = unguarded_partition_pivot(v, first, last, less);
-        introsort_loop(v, cut, last, depth_limit, less);
-        last = cut;
-    }
-}
-
-fn unguarded_partition_pivot<T: Copy>(
-    v: &mut [T],
-    first: usize,
-    last: usize,
-    less: &mut impl FnMut(&T, &T) -> bool,
-) -> usize {
-    let mid = first + (last - first) / 2;
-    move_median_to_first(v, first, first + 1, mid, last - 1, less);
-    unguarded_partition(v, first + 1, last, first, less)
-}
-
-fn move_median_to_first<T: Copy>(
-    v: &mut [T],
-    result: usize,
-    a: usize,
-    b: usize,
-    c: usize,
-    less: &mut impl FnMut(&T, &T) -> bool,
-) {
-    let median = if less(&v[a], &v[b]) {
-        if less(&v[b], &v[c]) {
-            b
-        } else if less(&v[a], &v[c]) {
-            c
+        let (mid_first, mid_last) = partition_by_median_guess(v, first, last, less);
+        ideal = (ideal >> 1) + (ideal >> 2);
+        if mid_first - first < last - mid_last {
+            sort_unchecked(&mut v[first..mid_first], ideal, less);
+            first = mid_last;
         } else {
-            a
+            sort_unchecked(&mut v[mid_last..last], ideal, less);
+            last = mid_first;
         }
-    } else if less(&v[a], &v[c]) {
-        a
-    } else if less(&v[b], &v[c]) {
-        c
-    } else {
-        b
-    };
-    v.swap(result, median);
-}
-
-fn unguarded_partition<T: Copy>(
-    v: &mut [T],
-    mut first: usize,
-    mut last: usize,
-    pivot: usize,
-    less: &mut impl FnMut(&T, &T) -> bool,
-) -> usize {
-    loop {
-        while less(&v[first], &v[pivot]) {
-            first += 1;
-        }
-        last -= 1;
-        while less(&v[pivot], &v[last]) {
-            last -= 1;
-        }
-        if first >= last {
-            return first;
-        }
-        v.swap(first, last);
-        first += 1;
     }
 }
 
-fn final_insertion_sort<T: Copy>(v: &mut [T], less: &mut impl FnMut(&T, &T) -> bool) {
-    if v.len() > THRESHOLD {
-        insertion_sort(v, 0, THRESHOLD, less);
-        for i in THRESHOLD..v.len() {
-            unguarded_linear_insert(v, i, less);
-        }
-    } else {
-        insertion_sort(v, 0, v.len(), less);
-    }
-}
-
+/// `_Insertion_sort_unchecked`. The first branch moves a new minimum to
+/// the front, the second walks the hole down; the loop needs no bound
+/// check because `v[first]` is not greater than the value.
 fn insertion_sort<T: Copy>(
     v: &mut [T],
     first: usize,
@@ -127,122 +58,233 @@ fn insertion_sort<T: Copy>(
     if first == last {
         return;
     }
-    for i in first + 1..last {
-        if less(&v[i], &v[first]) {
-            let value = v[i];
-            v.copy_within(first..i, first + 1);
+    for mid in first + 1..last {
+        let value = v[mid];
+        if less(&value, &v[first]) {
+            v.copy_within(first..mid, first + 1);
             v[first] = value;
         } else {
-            unguarded_linear_insert(v, i, less);
+            let mut hole = mid;
+            let mut prev = hole;
+            loop {
+                prev -= 1;
+                if !less(&value, &v[prev]) {
+                    break;
+                }
+                v[hole] = v[prev];
+                hole = prev;
+            }
+            v[hole] = value;
         }
     }
 }
 
-/// Moves `v[last]` down past the greater elements before it; one that is not
-/// greater is known to be there.
-fn unguarded_linear_insert<T: Copy>(
+/// `_Med3_unchecked`: sorts three elements into first, mid, last.
+fn med3<T: Copy>(
     v: &mut [T],
-    mut last: usize,
+    first: usize,
+    mid: usize,
+    last: usize,
     less: &mut impl FnMut(&T, &T) -> bool,
 ) {
-    let value = v[last];
-    let mut next = last - 1;
-    while less(&value, &v[next]) {
-        v[last] = v[next];
-        last = next;
-        if next == 0 {
-            break;
-        }
-        next -= 1;
+    if less(&v[mid], &v[first]) {
+        v.swap(mid, first);
     }
-    v[last] = value;
+    if less(&v[last], &v[mid]) {
+        v.swap(last, mid);
+        if less(&v[mid], &v[first]) {
+            v.swap(mid, first);
+        }
+    }
 }
 
-/// `std::__partial_sort(first, last, last)`: make a heap, then sort it.
+/// `_Guess_median_unchecked`: the ninther for more than 40 elements, the
+/// median of three below.
+fn guess_median<T: Copy>(
+    v: &mut [T],
+    first: usize,
+    mid: usize,
+    last: usize,
+    less: &mut impl FnMut(&T, &T) -> bool,
+) {
+    let count = last - first;
+    if 40 < count {
+        let step = (count + 1) >> 3;
+        let two_step = step << 1;
+        med3(v, first, first + step, first + two_step, less);
+        med3(v, mid - step, mid, mid + step, less);
+        med3(v, last - two_step, last - step, last, less);
+        med3(v, first + step, mid, last - step, less);
+    } else {
+        med3(v, first, mid, last, less);
+    }
+}
+
+/// `_Partition_by_median_guess_unchecked`: a fat partition that keeps the
+/// elements equal to the pivot together. Returns the range of the pivot
+/// block.
+fn partition_by_median_guess<T: Copy>(
+    v: &mut [T],
+    first: usize,
+    last: usize,
+    less: &mut impl FnMut(&T, &T) -> bool,
+) -> (usize, usize) {
+    let mid = first + ((last - first) >> 1);
+    guess_median(v, first, mid, last - 1, less);
+    let mut pfirst = mid;
+    let mut plast = pfirst + 1;
+
+    while first < pfirst && !less(&v[pfirst - 1], &v[pfirst]) && !less(&v[pfirst], &v[pfirst - 1]) {
+        pfirst -= 1;
+    }
+    while plast < last && !less(&v[plast], &v[pfirst]) && !less(&v[pfirst], &v[plast]) {
+        plast += 1;
+    }
+
+    let mut gfirst = plast;
+    let mut glast = pfirst;
+
+    loop {
+        while gfirst < last {
+            if less(&v[pfirst], &v[gfirst]) {
+                gfirst += 1;
+            } else if less(&v[gfirst], &v[pfirst]) {
+                break;
+            } else {
+                if plast != gfirst {
+                    v.swap(plast, gfirst);
+                }
+                plast += 1;
+                gfirst += 1;
+            }
+        }
+
+        while first < glast {
+            let glast_prev = glast - 1;
+            if less(&v[glast_prev], &v[pfirst]) {
+                glast -= 1;
+            } else if less(&v[pfirst], &v[glast_prev]) {
+                break;
+            } else {
+                pfirst -= 1;
+                if pfirst != glast_prev {
+                    v.swap(pfirst, glast_prev);
+                }
+                glast -= 1;
+            }
+        }
+
+        if glast == first && gfirst == last {
+            return (pfirst, plast);
+        }
+
+        if glast == first {
+            // No room at the bottom: rotate the pivot upward.
+            if plast != gfirst {
+                v.swap(pfirst, plast);
+            }
+            plast += 1;
+            v.swap(pfirst, gfirst);
+            pfirst += 1;
+            gfirst += 1;
+        } else if gfirst == last {
+            // No room at the top: rotate the pivot downward.
+            glast -= 1;
+            pfirst -= 1;
+            if glast != pfirst {
+                v.swap(glast, pfirst);
+            }
+            plast -= 1;
+            v.swap(pfirst, plast);
+        } else {
+            glast -= 1;
+            v.swap(gfirst, glast);
+            gfirst += 1;
+        }
+    }
+}
+
+/// `_Make_heap_unchecked` then `_Sort_heap_unchecked`.
 fn heap_sort<T: Copy>(v: &mut [T], less: &mut impl FnMut(&T, &T) -> bool) {
     make_heap(v, &mut *less);
     let mut last = v.len();
-    while last > 1 {
+    while last >= 2 {
+        pop_heap(&mut v[..last], &mut *less);
         last -= 1;
-        // `__pop_heap(first, last, last)`.
-        let value = v[last];
-        v[last] = v[0];
-        adjust_heap(v, 0, last, value, less);
     }
 }
 
-/// `std::make_heap`: `less` puts the greatest element on top.
+/// `make_heap`: `less` puts the greatest element on top. A port of
+/// `_Make_heap_unchecked`.
 pub(crate) fn make_heap<T: Copy>(v: &mut [T], mut less: impl FnMut(&T, &T) -> bool) {
-    let len = v.len();
-    if len < 2 {
-        return;
-    }
-    let mut parent = (len - 2) / 2;
-    loop {
-        let value = v[parent];
-        adjust_heap(v, parent, len, value, &mut less);
-        if parent == 0 {
-            break;
-        }
-        parent -= 1;
-    }
-}
-
-/// `std::push_heap`: adds the last element of `v` to the heap before it.
-pub(crate) fn push_heap<T: Copy>(v: &mut [T], mut less: impl FnMut(&T, &T) -> bool) {
-    let Some(last) = v.len().checked_sub(1) else {
-        return;
-    };
-    let value = v[last];
-    let mut hole = last;
+    let bottom = v.len();
+    let mut hole = bottom >> 1;
     while hole > 0 {
-        let parent = (hole - 1) / 2;
-        if !less(&v[parent], &value) {
-            break;
-        }
-        v[hole] = v[parent];
-        hole = parent;
+        hole -= 1;
+        let value = v[hole];
+        pop_heap_hole_by_index(v, hole, bottom, value, &mut less);
     }
-    v[hole] = value;
 }
 
-/// `std::pop_heap`: moves the top of the heap to the end of `v` and makes a
-/// heap of the rest.
+/// `push_heap`: adds the last element of `v` to the heap before it. A
+/// port of `push_heap` and `_Push_heap_by_index`.
+pub(crate) fn push_heap<T: Copy>(v: &mut [T], mut less: impl FnMut(&T, &T) -> bool) {
+    if let Some(hole) = v.len().checked_sub(1).filter(|&hole| hole > 0) {
+        let value = v[hole];
+        push_heap_by_index(v, hole, 0, value, &mut less);
+    }
+}
+
+/// `pop_heap`: moves the top of the heap to the end of `v` and makes a
+/// heap of the rest. A port of `_Pop_heap_unchecked`.
 pub(crate) fn pop_heap<T: Copy>(v: &mut [T], mut less: impl FnMut(&T, &T) -> bool) {
     let len = v.len();
-    if len > 1 {
+    if len >= 2 {
         let last = len - 1;
         let value = v[last];
         v[last] = v[0];
-        adjust_heap(v, 0, last, value, &mut less);
+        pop_heap_hole_by_index(v, 0, last, value, &mut less);
     }
 }
 
-fn adjust_heap<T: Copy>(
+/// `_Pop_heap_hole_by_index`: the value sinks to the larger child and
+/// rises back to stop inside the heap.
+fn pop_heap_hole_by_index<T: Copy>(
     v: &mut [T],
-    mut hole: usize,
-    len: usize,
+    hole: usize,
+    bottom: usize,
     value: T,
     less: &mut impl FnMut(&T, &T) -> bool,
 ) {
     let top = hole;
-    let mut second_child = hole;
-    while second_child < (len - 1) / 2 {
-        second_child = 2 * (second_child + 1);
-        if less(&v[second_child], &v[second_child - 1]) {
-            second_child -= 1;
+    let mut hole = hole;
+    let mut idx = hole;
+    let max_non_leaf = (bottom - 1) >> 1;
+    while idx < max_non_leaf {
+        idx = 2 * idx + 2;
+        if less(&v[idx], &v[idx - 1]) {
+            idx -= 1;
         }
-        v[hole] = v[second_child];
-        hole = second_child;
+        v[hole] = v[idx];
+        hole = idx;
     }
-    if len & 1 == 0 && second_child == (len - 2) / 2 {
-        second_child = 2 * (second_child + 1);
-        v[hole] = v[second_child - 1];
-        hole = second_child - 1;
+    if idx == max_non_leaf && bottom % 2 == 0 {
+        v[hole] = v[bottom - 1];
+        hole = bottom - 1;
     }
-    // `__push_heap`.
-    while hole > top {
-        let parent = (hole - 1) / 2;
+    push_heap_by_index(v, hole, top, value, less);
+}
+
+/// `_Push_heap_by_index`: the value rises while its parent is less.
+fn push_heap_by_index<T: Copy>(
+    v: &mut [T],
+    mut hole: usize,
+    top: usize,
+    value: T,
+    less: &mut impl FnMut(&T, &T) -> bool,
+) {
+    while top < hole {
+        let parent = (hole - 1) >> 1;
         if !less(&v[parent], &value) {
             break;
         }
@@ -298,7 +340,7 @@ mod tests {
         let drain = |mut heap: Vec<u32>| {
             let mut popped = Vec::new();
             while !heap.is_empty() {
-                super::pop_heap(&mut heap, less);
+                super::pop_heap(&mut heap, &less);
                 popped.push(heap.pop().unwrap());
             }
             popped
@@ -306,11 +348,94 @@ mod tests {
         let mut pushed = Vec::new();
         for &x in &values {
             pushed.push(x);
-            super::push_heap(&mut pushed, less);
+            super::push_heap(&mut pushed, &less);
         }
         assert_eq!(drain(pushed), expected);
         let mut made = values.clone();
-        super::make_heap(&mut made, less);
+        super::make_heap(&mut made, &less);
         assert_eq!(drain(made), expected);
+    }
+
+    /// The port against the permutation the MSVC STL itself produced for
+    /// the same inputs: `tmp-msvc-sort/gen.cpp`, compiled with the same
+    /// compiler, wrote `tests/data/msvc_sort_reference.txt`. The inputs
+    /// are tie-heavy, so the order of the equal elements is exactly what
+    /// this checks.
+    #[test]
+    fn sort_matches_the_msvc_stl() {
+        let reference = std::fs::read_to_string(concat!(
+            env!("CARGO_MANIFEST_DIR"),
+            "/tests/data/msvc_sort_reference.txt"
+        ))
+        .unwrap();
+        let mut lines = reference.lines().map(str::trim);
+        while let (Some(name), Some(ids)) = (lines.next(), lines.next()) {
+            let mut items = input(name);
+            let expected: Vec<usize> = ids
+                .split_whitespace()
+                .map(|id| id.parse().unwrap())
+                .collect();
+            super::sort(&mut items, |a, b| a.key < b.key);
+            let got: Vec<usize> = items.iter().map(|item| item.id).collect();
+            assert_eq!(got, expected, "array {name}");
+        }
+    }
+
+    /// The input of array `name`, as `gen.cpp` builds it: the kind, an
+    /// underscore, the length.
+    fn input(name: &str) -> Vec<Item> {
+        let (kind, len) = name.rsplit_once('_').unwrap();
+        let len: usize = len.parse().unwrap();
+        match kind {
+            // The generator's seed runs on across the random arrays, in
+            // length order, so an array starts wherever the shorter ones
+            // ended.
+            "random" => {
+                const LENGTHS: [usize; 8] = [1, 31, 32, 33, 41, 100, 1000, 5000];
+                let draws_before: usize = LENGTHS.iter().take_while(|&&l| l != len).sum();
+                let mut seed = 987_654_321u32;
+                let mut rnd = || {
+                    seed = seed.wrapping_mul(1_103_515_245).wrapping_add(12_345);
+                    seed >> 16
+                };
+                for _ in 0..draws_before {
+                    rnd();
+                }
+                (0..len)
+                    .map(|id| Item {
+                        key: (rnd() % 50) as i32,
+                        id,
+                    })
+                    .collect()
+            }
+            "sorted" => (0..len)
+                .map(|id| Item {
+                    key: (id / 7) as i32,
+                    id,
+                })
+                .collect(),
+            "organ" => (0..len)
+                .map(|id| {
+                    let i = id as i32;
+                    Item {
+                        key: 1000 - (i - 1000).abs(),
+                        id,
+                    }
+                })
+                .collect(),
+            "three_keys" => (0..len)
+                .map(|id| Item {
+                    key: (id % 3) as i32,
+                    id,
+                })
+                .collect(),
+            other => panic!("unknown array {other}"),
+        }
+    }
+
+    #[derive(Clone, Copy)]
+    struct Item {
+        key: i32,
+        id: usize,
     }
 }
