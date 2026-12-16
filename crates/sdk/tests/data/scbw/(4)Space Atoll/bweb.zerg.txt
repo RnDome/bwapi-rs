@@ -2,7 +2,7 @@ answers bweb 1
 map scbw/(4)Space Atoll.scm
 race 0
 used 312 1288f29e4a700fa5
-reserved 1375 04c0413da697d684
+reserved 1375 f037a707d96d8d04
 used at stage 0 312 1288f29e4a700fa5
 reserved at stage 0 312 1e8292696d21f3a5
 used at stage 1 312 1288f29e4a700fa5
@@ -15,8 +15,8 @@ placeable 160 5376 db8c35c24ee8b4e5
 placeable 142 6013 332885bf527e0204
 placeable 106 4079 498524878d0e3e84
 placeable 131 4079 498524878d0e3e84
-starting_main 8,119
-starting_natural 37,98
+starting_main 116,119
+starting_natural 87,98
 stations 14
 8,6 main choke 4 centroid 307,94 small - medium - angle 7.068583471 defenses 6,4 6,7 9,4 angle_bits 401c463abeccb2bb
 116,6 main choke 7 centroid 3798,91 small - medium - angle 5.497787144 defenses 117,4 120,4 120,7 angle_bits 4015fdbbe9bba775
@@ -33,13 +33,13 @@ stations 14
 62,82 choke - centroid 2052,2820 small - medium - angle 0.000000000 defenses 63,85 66,82 66,85 angle_bits 0000000000000000
 62,44 choke - centroid 2052,1307 small - medium - angle 0.000000000 defenses 63,42 66,42 66,45 angle_bits 0000000000000000
 blocks 37
-8,116 size 4 2 center 258,3712 small  | medium  | large  | wide 8,116
-5,116 size 3 2 center 161,3712 small  | medium 5,116 | large  | wide 
-12,116 size 3 2 center 385,3712 small  | medium 12,116 | large  | wide 
-8,114 size 3 2 center 257,3648 small  | medium 8,114 | large  | wide 
-13,119 size 3 2 center 417,3808 small  | medium 13,119 | large  | wide 
-3,121 size 3 2 center 97,3872 small  | medium 3,121 | large  | wide 
-3,117 size 2 2 center 97,3745 small 3,117 | medium  | large  | wide 
+116,116 size 4 2 center 3714,3712 small  | medium  | large  | wide 116,116
+112,119 size 3 2 center 3585,3808 small  | medium 112,119 | large  | wide 
+113,116 size 3 2 center 3617,3712 small  | medium 113,116 | large  | wide 
+112,121 size 3 2 center 3585,3872 small  | medium 112,121 | large  | wide 
+120,116 size 3 2 center 3841,3712 small  | medium 120,116 | large  | wide 
+116,114 size 3 2 center 3713,3648 small  | medium 116,114 | large  | wide 
+111,117 size 2 2 center 3553,3745 small 111,117 | medium  | large  | wide 
 21,12 size 4 3 center 674,384 small  | medium  | large 21,12 | wide 
 21,8 size 4 3 center 674,256 small  | medium  | large 21,8 | wide 
 16,12 size 4 3 center 514,384 small  | medium  | large 16,12 | wide 
@@ -62,14 +62,14 @@ blocks 37
 117,31 size 4 3 center 3746,992 small  | medium  | large 117,31 | wide 
 18,114 size 4 3 center 578,3648 small  | medium  | large 18,114 | wide 
 20,118 size 4 3 center 642,3776 small  | medium  | large 20,118 | wide 
-13,112 size 4 3 center 418,3584 small  | medium  | large 13,112 | wide 
+13,114 size 4 3 center 418,3648 small  | medium  | large 13,114 | wide 
 25,117 size 4 3 center 802,3744 small  | medium  | large 25,117 | wide 
-20,122 size 4 3 center 642,3904 small  | medium  | large 20,122 | wide 
-107,114 size 4 3 center 3426,3648 small  | medium  | large 107,114 | wide 
-107,118 size 4 3 center 3426,3776 small  | medium  | large 107,118 | wide 
-112,114 size 4 3 center 3586,3648 small  | medium  | large 112,114 | wide 
-102,116 size 4 3 center 3266,3712 small  | medium  | large 102,116 | wide 
-113,110 size 4 3 center 3618,3520 small  | medium  | large 113,110 | wide 
+11,110 size 4 3 center 354,3520 small  | medium  | large 11,110 | wide 
+106,114 size 4 3 center 3394,3648 small  | medium  | large 106,114 | wide 
+106,118 size 4 3 center 3394,3776 small  | medium  | large 106,118 | wide 
+111,112 size 4 3 center 3554,3584 small  | medium  | large 111,112 | wide 
+101,116 size 4 3 center 3234,3712 small  | medium  | large 101,116 | wide 
+105,122 size 4 3 center 3362,3904 small  | medium  | large 105,122 | wide 
 walls 0
 searches
 37 mode 3 from 62,6: ffd80531caeb081d

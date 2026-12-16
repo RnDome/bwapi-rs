@@ -2,7 +2,7 @@ answers bweb 1
 map scbw/(4)Space Atoll.scm
 race 1
 used 312 1288f29e4a700fa5
-reserved 2973 b1d2ad258f8582e4
+reserved 2963 f16b7f2d8e14d664
 used at stage 0 312 1288f29e4a700fa5
 reserved at stage 0 312 1e8292696d21f3a5
 used at stage 1 312 1288f29e4a700fa5
@@ -15,8 +15,8 @@ placeable 160 5376 db8c35c24ee8b4e5
 placeable 142 6013 332885bf527e0204
 placeable 106 4079 498524878d0e3e84
 placeable 131 4079 498524878d0e3e84
-starting_main 8,119
-starting_natural 37,98
+starting_main 116,119
+starting_natural 87,98
 stations 14
 8,6 main choke 4 centroid 307,94 small 12,7 medium - angle 7.068583471 defenses 6,4 6,7 9,4 angle_bits 401c463abeccb2bb
 116,6 main choke 7 centroid 3798,91 small 120,7 medium - angle 5.497787144 defenses 117,4 120,4 angle_bits 4015fdbbe9bba775
@@ -32,9 +32,9 @@ stations 14
 18,63 choke - centroid 832,2061 small 22,64 medium - angle 0.000000000 defenses 19,61 21,59 22,61 27,59 angle_bits 0000000000000000
 62,82 choke - centroid 2052,2820 small 66,83 medium - angle 0.000000000 defenses 63,85 66,85 angle_bits 0000000000000000
 62,44 choke - centroid 2052,1307 small 66,45 medium - angle 0.000000000 defenses 63,42 66,42 angle_bits 0000000000000000
-blocks 131
-35,105 size 3 2 center 1121,3360 defensive small  | medium 35,105 | large  | wide 
-7,111 size 10 6 center 229,3552 small 15,112 15,115 | medium  | large 7,111 7,114 11,111 11,114 | wide 
+blocks 128
+103,113 size 3 2 center 3297,3616 defensive small  | medium 103,113 | large  | wide 
+111,111 size 10 6 center 3557,3552 small 119,112 119,115 | medium  | large 111,111 111,114 115,111 115,114 | wide 
 21,1 size 10 9 center 677,32 small 29,2 29,5 29,8 | medium  | large 21,1 21,4 21,7 25,1 25,4 25,7 | wide 
 7,11 size 10 6 center 229,352 small 15,12 15,15 | medium  | large 7,11 7,14 11,11 11,14 | wide 
 15,23 size 6 6 center 483,737 small 19,24 19,27 | medium  | large 15,23 15,26 | wide 
@@ -47,10 +47,10 @@ blocks 131
 92,4 size 6 3 center 2947,128 small 96,5 | medium  | large 92,4 | wide 
 120,11 size 6 3 center 3843,352 small 124,12 | medium  | large 120,11 | wide 
 19,117 size 10 9 center 613,3744 small 27,118 27,121 27,124 | medium  | large 19,117 19,120 19,123 23,117 23,120 23,123 | wide 
+7,111 size 10 6 center 229,3552 small 15,112 15,115 | medium  | large 7,111 7,114 11,111 11,114 | wide 
 31,121 size 6 3 center 995,3872 small 35,122 | medium  | large 31,121 | wide 
-103,113 size 10 9 center 3301,3616 small 111,114 111,117 111,120 | medium  | large 103,113 103,116 103,119 107,113 107,116 107,119 | wide 
-95,119 size 6 6 center 3043,3809 small 99,120 99,123 | medium  | large 95,119 95,122 | wide 
-115,111 size 6 6 center 3683,3553 small 119,112 119,115 | medium  | large 115,111 115,114 | wide 
+99,117 size 10 9 center 3173,3744 small 107,118 107,121 107,124 | medium  | large 99,117 99,120 99,123 103,117 103,120 103,123 | wide 
+91,121 size 6 3 center 2915,3872 small 95,122 | medium  | large 91,121 | wide 
 0,0 size 3 2 center 1,0 small  | medium 0,0 | large  | wide 
 0,2 size 3 2 center 1,64 small  | medium 0,2 | large  | wide 
 3,0 size 3 2 center 97,0 small  | medium 3,0 | large  | wide 
@@ -141,6 +141,8 @@ blocks 131
 21,114 size 3 2 center 673,3648 small  | medium 21,114 | large  | wide 
 21,112 size 3 2 center 673,3584 small  | medium 21,112 | large  | wide 
 30,118 size 3 2 center 961,3776 small  | medium 30,118 | large  | wide 
+24,111 size 3 2 center 769,3552 small  | medium 24,111 | large  | wide 
+27,110 size 3 2 center 865,3520 small  | medium 27,110 | large  | wide 
 125,124 size 3 2 center 4001,3968 small  | medium 125,124 | large  | wide 
 125,122 size 3 2 center 4001,3904 small  | medium 125,122 | large  | wide 
 125,117 size 3 2 center 4001,3744 small  | medium 125,117 | large  | wide 
@@ -149,21 +151,16 @@ blocks 131
 122,117 size 3 2 center 3905,3744 small  | medium 122,117 | large  | wide 
 122,115 size 3 2 center 3905,3680 small  | medium 122,115 | large  | wide 
 122,113 size 3 2 center 3905,3616 small  | medium 122,113 | large  | wide 
-109,125 size 3 2 center 3489,4000 small  | medium 109,125 | large  | wide 
 111,123 size 3 2 center 3553,3936 small  | medium 111,123 | large  | wide 
-106,125 size 3 2 center 3393,4000 small  | medium 106,125 | large  | wide 
-108,123 size 3 2 center 3457,3936 small  | medium 108,123 | large  | wide 
-103,125 size 3 2 center 3297,4000 small  | medium 103,125 | large  | wide 
-105,123 size 3 2 center 3361,3936 small  | medium 105,123 | large  | wide 
-102,123 size 3 2 center 3265,3936 small  | medium 102,123 | large  | wide 
+112,121 size 3 2 center 3585,3872 small  | medium 112,121 | large  | wide 
+95,125 size 3 2 center 3041,4000 small  | medium 95,125 | large  | wide 
 115,108 size 3 2 center 3681,3456 small  | medium 115,108 | large  | wide 
-90,124 size 3 2 center 2881,3968 small  | medium 90,124 | large  | wide 
+92,125 size 3 2 center 2945,4000 small  | medium 92,125 | large  | wide 
 86,122 size 3 2 center 2753,3904 small  | medium 86,122 | large  | wide 
-89,122 size 3 2 center 2849,3904 small  | medium 89,122 | large  | wide 
-111,110 size 3 2 center 3553,3520 small  | medium 111,110 | large  | wide 
-90,120 size 3 2 center 2881,3840 small  | medium 90,120 | large  | wide 
-99,116 size 3 2 center 3169,3712 small  | medium 99,116 | large  | wide 
-99,110 size 3 2 center 3169,3520 small  | medium 99,110 | large  | wide 
+107,114 size 3 2 center 3425,3648 small  | medium 107,114 | large  | wide 
+107,112 size 3 2 center 3425,3584 small  | medium 107,112 | large  | wide 
+95,118 size 3 2 center 3041,3776 small  | medium 95,118 | large  | wide 
+101,111 size 3 2 center 3233,3552 small  | medium 101,111 | large  | wide 
 walls 0
 searches
 37 mode 3 from 62,6: ffd80531caeb081d

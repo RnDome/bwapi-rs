@@ -2,7 +2,7 @@ answers bweb 1
 map scbw/(2)Fading Realm.scx
 race 1
 used 148 ebd95871869833e5
-reserved 1952 f39491a480230f05
+reserved 1940 0ceaaf720a8b11c5
 used at stage 0 148 ebd95871869833e5
 reserved at stage 0 148 5757442132143de5
 used at stage 1 148 ebd95871869833e5
@@ -18,14 +18,14 @@ placeable 131 4442 b64d5f2d1053f1a5
 starting_main 25,18
 starting_natural 115,6
 stations 7
-25,18 main choke 5 centroid 736,512 small 29,19 medium - angle 1.570796327 defenses 23,16 23,19 26,16 angle_bits 3ff921fb54442d18
+25,18 main choke 7 centroid 736,512 small 29,19 medium - angle 1.570796327 defenses 23,16 23,19 26,16 angle_bits 3ff921fb54442d18
 99,74 main choke 0 centroid 3360,2528 small 103,75 medium - angle 4.712388980 defenses 100,77 103,77 angle_bits 4012d97c7f3321d2
-115,6 natural choke 8 centroid 3881,118 small 119,7 medium - angle 6.283185307 defenses 116,4 119,4 angle_bits 401921fb54442d18
-62,46 natural choke 7 centroid 2006,1522 small 66,47 medium - angle 2.356194490 defenses 60,44 60,47 63,44 angle_bits 4002d97c7f3321d2
+115,6 natural choke 4 centroid 3881,118 small 119,7 medium - angle 6.283185307 defenses 116,4 119,4 angle_bits 401921fb54442d18
+62,46 natural choke 5 centroid 2006,1522 small 66,47 medium - angle 2.356194490 defenses 60,44 60,47 63,44 angle_bits 4002d97c7f3321d2
 7,59 choke - centroid 146,1814 small 11,60 medium - angle 0.000000000 defenses 5,57 5,60 7,55 8,57 13,55 angle_bits 0000000000000000
 117,34 choke - centroid 3949,1257 small 121,35 medium - angle 0.000000000 defenses 113,41 118,37 121,37 angle_bits 0000000000000000
 9,87 choke - centroid 214,2953 small 13,88 medium - angle 0.000000000 defenses 7,87 7,90 10,90 angle_bits 0000000000000000
-blocks 100
+blocks 98
 87,3 size 3 2 center 2785,96 defensive small  | medium 87,3 | large  | wide 
 27,23 size 10 6 center 869,736 small 35,24 35,27 | medium  | large 27,23 27,26 31,23 31,26 | wide 
 73,14 size 10 9 center 2341,448 small 81,15 81,18 81,21 | medium  | large 73,14 73,17 73,20 77,14 77,17 77,20 | wide 
@@ -111,9 +111,7 @@ blocks 100
 91,77 size 3 2 center 2913,2464 small  | medium 91,77 | large  | wide 
 88,79 size 3 2 center 2817,2528 small  | medium 88,79 | large  | wide 
 95,68 size 3 2 center 3041,2176 small  | medium 95,68 | large  | wide 
-52,75 size 3 2 center 1665,2400 small  | medium 52,75 | large  | wide 
-50,73 size 3 2 center 1601,2336 small  | medium 50,73 | large  | wide 
-54,73 size 3 2 center 1729,2336 small  | medium 54,73 | large  | wide 
+50,74 size 3 2 center 1601,2368 small  | medium 50,74 | large  | wide 
 42,68 size 3 2 center 1345,2176 small  | medium 42,68 | large  | wide 
 45,68 size 3 2 center 1441,2176 small  | medium 45,68 | large  | wide 
 42,66 size 3 2 center 1345,2112 small  | medium 42,66 | large  | wide 
@@ -128,17 +126,17 @@ blocks 100
 59,59 size 3 2 center 1889,1888 small  | medium 59,59 | large  | wide 
 walls 0
 searches
-37 mode 3 from 7,59: d27695a029118eef
-37 mode 3 from 117,34: fd798f829414dffd
-37 mode 3 from 62,46: 48c8dd1571e9de66
-37 mode 3 from 25,18: 290770622a33540e
-37 mode 3 from 115,6: 81673d4a1e8dd552
-37 mode 3 from 99,74: 3704110f1819b626
-37 mode 3 from 9,87: 422940ec074e6b3c
-66 mode 3 from 7,59: 3e08d220ef73db6e
-66 mode 3 from 117,34: 5c7d551fc8d66f7f
-66 mode 3 from 62,46: d1ef82e382a29f32
-66 mode 3 from 25,18: 53cc9ce361d6c3c5
-66 mode 3 from 115,6: f52536d1879d64e6
-66 mode 3 from 99,74: 0363c58777a9f0ca
-66 mode 3 from 9,87: 380c531e2d5646aa
+37 mode 3 from 7,59: ace41d7a01ca8fab
+37 mode 3 from 117,34: ccb51c9171b327c5
+37 mode 3 from 25,18: 8fb0bcb616a33aba
+37 mode 3 from 115,6: c431b4a17f4bed66
+37 mode 3 from 62,46: 60644b376c34a786
+37 mode 3 from 99,74: e137d344ee4afc16
+37 mode 3 from 9,87: c38bedcaa7070aa0
+66 mode 3 from 7,59: f74b47c033981c1a
+66 mode 3 from 117,34: b077079365e4d94f
+66 mode 3 from 25,18: df5d53103354d1bd
+66 mode 3 from 115,6: 3d81b8e573b95af6
+66 mode 3 from 62,46: 393b18def38fb3b2
+66 mode 3 from 99,74: 3652f0ba99cfcf76
+66 mode 3 from 9,87: 6942056804107d9a

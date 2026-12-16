@@ -2,7 +2,7 @@ answers bweb 1
 map scbw/(2)Discovery.scm
 race 1
 used 156 0ae2616e04c8f365
-reserved 1875 d375704ca34647c4
+reserved 1813 b18251e7c2307ae4
 used at stage 0 156 0ae2616e04c8f365
 reserved at stage 0 156 696e3c0e8f6ce165
 used at stage 1 156 0ae2616e04c8f365
@@ -25,7 +25,7 @@ stations 7
 59,58 choke - centroid 1956,2116 small 63,59 medium - angle 0.000000000 defenses 63,61 angle_bits 0000000000000000
 111,116 choke - centroid 3612,3938 small 115,117 medium - angle 0.000000000 defenses 112,119 115,119 angle_bits 0000000000000000
 13,7 choke - centroid 508,110 small 17,8 medium - angle 0.000000000 defenses 11,5 11,8 14,5 angle_bits 0000000000000000
-blocks 74
+blocks 69
 60,24 size 3 2 center 1921,768 defensive small  | medium 60,24 | large  | wide 
 99,24 size 10 6 center 3173,768 small 107,25 107,28 | medium  | large 99,24 99,27 103,24 103,27 | wide 
 73,20 size 10 9 center 2341,640 small 81,21 81,24 81,27 | medium  | large 73,20 73,23 73,26 77,20 77,23 77,26 | wide 
@@ -33,7 +33,6 @@ blocks 74
 45,20 size 10 6 center 1445,640 small 53,21 53,24 | medium  | large 45,20 45,23 49,20 49,23 | wide 
 37,20 size 6 9 center 1187,641 small 41,21 41,24 41,27 | medium  | large 37,20 37,23 37,26 | wide 
 33,15 size 6 3 center 1059,480 small 37,16 | medium  | large 33,15 | wide 
-25,15 size 6 3 center 803,480 small 29,16 | medium  | large 25,15 | wide 
 43,104 size 10 9 center 1381,3328 small 51,105 51,108 51,111 | medium  | large 43,104 43,107 43,110 47,104 47,107 47,110 | wide 
 31,97 size 10 9 center 997,3104 small 39,98 39,101 39,104 | medium  | large 31,97 31,100 31,103 35,97 35,100 35,103 | wide 
 61,107 size 10 6 center 1957,3424 small 69,108 69,111 | medium  | large 61,107 61,110 65,107 65,110 | wide 
@@ -57,12 +56,9 @@ blocks 74
 113,30 size 3 2 center 3617,960 small  | medium 113,30 | large  | wide 
 113,32 size 3 2 center 3617,1024 small  | medium 113,32 | large  | wide 
 111,34 size 3 2 center 3553,1088 small  | medium 111,34 | large  | wide 
-19,16 size 3 2 center 609,512 small  | medium 19,16 | large  | wide 
 110,31 size 3 2 center 3521,992 small  | medium 110,31 | large  | wide 
-19,18 size 3 2 center 609,576 small  | medium 19,18 | large  | wide 
 109,36 size 3 2 center 3489,1152 small  | medium 109,36 | large  | wide 
 108,33 size 3 2 center 3457,1056 small  | medium 108,33 | large  | wide 
-26,12 size 3 2 center 833,384 small  | medium 26,12 | large  | wide 
 93,9 size 3 2 center 2977,288 small  | medium 93,9 | large  | wide 
 106,35 size 3 2 center 3393,1120 small  | medium 106,35 | large  | wide 
 34,12 size 3 2 center 1089,384 small  | medium 34,12 | large  | wide 
@@ -92,7 +88,6 @@ blocks 74
 37,120 size 3 2 center 1185,3840 small  | medium 37,120 | large  | wide 
 35,118 size 3 2 center 1121,3776 small  | medium 35,118 | large  | wide 
 30,112 size 3 2 center 961,3584 small  | medium 30,112 | large  | wide 
-57,111 size 3 2 center 1825,3552 small  | medium 57,111 | large  | wide 
 72,110 size 3 2 center 2305,3520 small  | medium 72,110 | large  | wide 
 75,109 size 3 2 center 2401,3488 small  | medium 75,109 | large  | wide 
 72,108 size 3 2 center 2305,3456 small  | medium 72,108 | large  | wide 

@@ -2,7 +2,7 @@ answers bweb 1
 map scbw/(2)Challenger.scm
 race 2
 used 180 20a96e4afa446de5
-reserved 1695 ff2ce9adc0fbfee4
+reserved 1695 59103f86c92f3ee4
 used at stage 0 180 20a96e4afa446de5
 reserved at stage 0 180 77f1882db5ac27e5
 used at stage 1 180 20a96e4afa446de5
@@ -20,15 +20,15 @@ starting_natural 55,9
 stations 12
 32,7 main choke 0 centroid 945,128 small - medium - angle 7.068583471 defenses 30,5 30,8 33,5 34,3 40,3 angle_bits 401c463abeccb2bb
 60,117 main choke 1 centroid 2023,3964 small - medium - angle 3.926990817 defenses 58,117 58,120 61,120 angle_bits 400f6a7a2955385e
-55,9 natural choke 0 centroid 1920,512 small - medium - angle 0.392699082 defenses 53,7 53,10 56,7 angle_bits 3fd921fb54442d18
+55,9 natural choke 0 centroid 1920,512 small - medium - angle 0.000000000 defenses 53,7 53,10 56,7 angle_bits 0000000000000000
 34,110 natural choke 1 centroid 1120,3744 small - medium - angle 2.356194490 defenses 32,111 angle_bits 4002d97c7f3321d2
 6,72 choke - centroid 352,2176 small - medium - angle 0.000000000 defenses 4,70 4,73 7,68 7,70 angle_bits 0000000000000000
 80,48 choke - centroid 2720,1760 small - medium - angle 0.000000000 defenses 78,46 78,49 81,46 81,55 87,55 angle_bits 0000000000000000
 81,13 choke - centroid 2696,294 small - medium - angle 0.000000000 defenses 79,11 79,14 82,11 angle_bits 0000000000000000
 10,111 choke - centroid 368,3766 small - medium - angle 0.000000000 defenses 8,111 8,114 11,114 angle_bits 0000000000000000
 22,55 choke - centroid 617,1968 small - medium - angle 0.000000000 defenses 20,55 20,58 23,58 angle_bits 0000000000000000
-0,32 choke 10 centroid 100,848 small - medium - angle 1.570796327 defenses 1,30 4,30 4,33 angle_bits 3ff921fb54442d18
 90,84 choke 19 centroid 2962,2937 small - medium - angle 1.570796327 defenses 91,87 94,84 94,87 angle_bits 3ff921fb54442d18
+0,32 choke 10 centroid 100,848 small - medium - angle 1.570796327 defenses 1,30 4,30 4,33 angle_bits 3ff921fb54442d18
 59,72 choke - centroid 2162,2246 small - medium - angle 0.000000000 defenses 60,70 63,70 63,73 angle_bits 0000000000000000
 blocks 41
 32,12 size 8 5 center 1028,384 small 32,12 | medium 34,12 37,12 | large 32,14 36,14 | wide 
@@ -54,14 +54,13 @@ blocks 41
 10,2 size 2 2 center 321,65 small 10,2 | medium  | large  | wide 
 8,5 size 2 2 center 257,161 small 8,5 | medium  | large  | wide 
 12,2 size 2 2 center 385,65 small 12,2 | medium  | large  | wide 
-68,36 size 2 2 center 2177,1153 small 68,36 | medium  | large  | wide 
-66,35 size 2 2 center 2113,1121 small 66,35 | medium  | large  | wide 
-67,42 size 2 2 center 2145,1345 small 67,42 | medium  | large  | wide 
-64,34 size 2 2 center 2049,1089 small 64,34 | medium  | large  | wide 
-64,36 size 2 2 center 2049,1153 small 64,36 | medium  | large  | wide 
+67,36 size 2 2 center 2145,1153 small 67,36 | medium  | large  | wide 
+65,35 size 2 2 center 2081,1121 small 65,35 | medium  | large  | wide 
 60,30 size 2 2 center 1921,961 small 60,30 | medium  | large  | wide 
 58,41 size 2 2 center 1857,1313 small 58,41 | medium  | large  | wide 
+50,36 size 2 2 center 1601,1153 small 50,36 | medium  | large  | wide 
 56,42 size 2 2 center 1793,1345 small 56,42 | medium  | large  | wide 
+54,43 size 2 2 center 1729,1377 small 54,43 | medium  | large  | wide 
 54,41 size 2 2 center 1729,1313 small 54,41 | medium  | large  | wide 
 88,122 size 2 2 center 2817,3905 small 88,122 | medium  | large  | wide 
 86,123 size 2 2 center 2753,3937 small 86,123 | medium  | large  | wide 
@@ -69,8 +68,9 @@ blocks 41
 86,121 size 2 2 center 2753,3873 small 86,121 | medium  | large  | wide 
 82,125 size 2 2 center 2625,4001 small 82,125 | medium  | large  | wide 
 36,103 size 2 2 center 1153,3297 small 36,103 | medium  | large  | wide 
-35,94 size 2 2 center 1121,3009 small 35,94 | medium  | large  | wide 
-37,93 size 2 2 center 1185,2977 small 37,93 | medium  | large  | wide 
+36,93 size 2 2 center 1153,2977 small 36,93 | medium  | large  | wide 
+38,92 size 2 2 center 1217,2945 small 38,92 | medium  | large  | wide 
+38,94 size 2 2 center 1217,3009 small 38,94 | medium  | large  | wide 
 40,91 size 2 2 center 1281,2913 small 40,91 | medium  | large  | wide 
 walls 0
 searches

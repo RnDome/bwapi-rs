@@ -2,19 +2,19 @@ answers bweb 1
 map scai/(2)Showdown.scx
 race 2
 used 140 a7484dd1e1522065
-reserved 1313 ed7edfbdad7cd764
+reserved 1317 773c7ab0a41ce0a4
 used at stage 0 140 a7484dd1e1522065
 reserved at stage 0 140 b061391b18c73a65
 used at stage 1 140 a7484dd1e1522065
 reserved at stage 1 467 04484f75e5ca4804
 used at stage 2 140 a7484dd1e1522065
 reserved at stage 2 467 04484f75e5ca4804
-placeable 156 6471 b6f35bf3ddf989c4
-placeable 109 5842 88f00ab398344805
-placeable 160 4566 163b48f7d7a1f025
-placeable 142 5172 16a9d3fbfe9eb2e5
-placeable 106 3850 a5a45b70f40845c5
-placeable 131 3850 a5a45b70f40845c5
+placeable 156 6466 5b0de175d164e565
+placeable 109 5837 45b4dcd04028f384
+placeable 160 4561 c27811e7ff7e75c4
+placeable 142 5167 b515f880e12f4d24
+placeable 106 3845 db036e3d53b410e4
+placeable 131 3845 db036e3d53b410e4
 starting_main 43,177
 starting_natural 53,137
 stations 8
@@ -26,7 +26,7 @@ stations 8
 28,80 choke - centroid 1040,2776 small - medium - angle 0.000000000 defenses 23,87 29,83 32,80 32,83 angle_bits 0000000000000000
 55,30 choke - centroid 1856,1092 small - medium - angle 0.000000000 defenses 55,26 56,28 59,28 59,31 61,26 angle_bits 0000000000000000
 2,158 choke - centroid 152,5020 small - medium - angle 0.000000000 defenses 1,165 3,161 6,158 6,161 angle_bits 0000000000000000
-blocks 40
+blocks 41
 43,170 size 8 5 center 1380,5440 small 43,170 | medium 45,170 48,170 | large 43,172 47,172 | wide 
 33,177 size 8 5 center 1060,5664 small 33,177 | medium 35,177 38,177 | large 33,179 37,179 | wide 
 21,23 size 18 6 center 681,736 small 29,24 29,26 | medium  | large 21,23 21,26 25,23 25,26 31,23 31,26 35,23 35,26 | wide 
@@ -35,11 +35,11 @@ blocks 40
 14,23 size 5 4 center 450,736 small 14,23 14,25 | medium 16,23 16,25 | large  | wide 
 8,22 size 5 4 center 258,704 small 8,22 8,24 | medium 10,22 10,24 | large  | wide 
 14,18 size 5 4 center 450,576 small 14,18 14,20 | medium 16,18 16,20 | large  | wide 
-23,165 size 18 6 center 745,5280 small 31,166 31,168 | medium  | large 23,165 23,168 27,165 27,168 33,165 33,168 37,165 37,168 | wide 
-24,152 size 5 4 center 770,4864 small 24,152 24,154 | medium 26,152 26,154 | large  | wide 
+23,166 size 18 6 center 745,5312 small 31,167 31,169 | medium  | large 23,166 23,169 27,166 27,169 33,166 33,169 37,166 37,169 | wide 
+24,153 size 5 4 center 770,4896 small 24,153 24,155 | medium 26,153 26,155 | large  | wide 
 26,159 size 5 4 center 834,5088 small 26,159 26,161 | medium 28,159 28,161 | large  | wide 
-27,173 size 5 4 center 866,5536 small 27,173 27,175 | medium 29,173 29,175 | large  | wide 
 52,166 size 5 4 center 1666,5312 small 52,166 52,168 | medium 54,166 54,168 | large  | wide 
+26,174 size 5 4 center 834,5568 small 26,174 26,176 | medium 28,174 28,176 | large  | wide 
 53,171 size 5 4 center 1698,5472 small 53,171 53,173 | medium 55,171 55,173 | large  | wide 
 18,0 size 2 2 center 577,1 small 18,0 | medium  | large  | wide 
 20,0 size 2 2 center 641,1 small 20,0 | medium  | large  | wide 
@@ -54,7 +54,7 @@ blocks 40
 46,49 size 2 2 center 1473,1569 small 46,49 | medium  | large  | wide 
 44,48 size 2 2 center 1409,1537 small 44,48 | medium  | large  | wide 
 42,47 size 2 2 center 1345,1505 small 42,47 | medium  | large  | wide 
-46,51 size 2 2 center 1473,1633 small 46,51 | medium  | large  | wide 
+47,51 size 2 2 center 1505,1633 small 47,51 | medium  | large  | wide 
 44,50 size 2 2 center 1409,1601 small 44,50 | medium  | large  | wide 
 40,189 size 2 2 center 1281,6049 small 40,189 | medium  | large  | wide 
 38,189 size 2 2 center 1217,6049 small 38,189 | medium  | large  | wide 
@@ -66,7 +66,8 @@ blocks 40
 22,156 size 2 2 center 705,4993 small 22,156 | medium  | large  | wide 
 22,154 size 2 2 center 705,4929 small 22,154 | medium  | large  | wide 
 30,152 size 2 2 center 961,4865 small 30,152 | medium  | large  | wide 
-27,150 size 2 2 center 865,4801 small 27,150 | medium  | large  | wide 
+26,151 size 2 2 center 833,4833 small 26,151 | medium  | large  | wide 
+28,151 size 2 2 center 897,4833 small 28,151 | medium  | large  | wide 
 walls 0
 searches
 37 mode 3 from 16,12: 157621f228bc4fd0

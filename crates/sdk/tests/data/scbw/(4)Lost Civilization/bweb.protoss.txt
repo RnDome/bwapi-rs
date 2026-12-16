@@ -2,26 +2,26 @@ answers bweb 1
 map scbw/(4)Lost Civilization.scm
 race 2
 used 248 3c38cb3adf3bdfa5
-reserved 2746 4721473e0364d845
+reserved 2700 45614d5772a84c25
 used at stage 0 248 3c38cb3adf3bdfa5
 reserved at stage 0 248 2e8bbdb5b13a93a5
 used at stage 1 248 3c38cb3adf3bdfa5
 reserved at stage 1 823 984bea8c9b999084
 used at stage 2 248 3c38cb3adf3bdfa5
-reserved at stage 2 869 cf4e1d50edc0e9c4
+reserved at stage 2 823 984bea8c9b999084
 placeable 156 8690 9069e25a70018705
 placeable 109 7868 935af4aebb56c9c5
 placeable 160 6006 44fd9d5a5f409bc5
-placeable 142 6911 a5e41a4c797c9064
+placeable 142 6910 0c47af5989ae1b25
 placeable 106 4582 3d09e9b4ebb5b865
 placeable 131 4582 3d09e9b4ebb5b865
-starting_main 4,7
-starting_natural 8,43
+starting_main 115,3
+starting_natural 111,36
 stations 12
 113,117 main choke 10 centroid 3786,3900 small - medium - angle 3.141592654 defenses 114,120 117,117 117,120 angle_bits 400921fb54442d18
 115,3 main choke 13 centroid 3925,195 small - medium - angle 0.000000000 defenses 114,10 116,6 119,3 119,6 120,10 angle_bits 0000000000000000
 4,7 main choke 15 centroid 224,110 small - medium - angle 0.000000000 defenses 5,5 8,5 8,8 angle_bits 0000000000000000
-9,118 main choke 18 centroid 160,3815 small - medium - angle 6.283185307 defenses 7,118 7,121 7,125 10,121 13,125 angle_bits 401921fb54442d18
+9,118 main choke 18 centroid 160,3815 small - medium - angle 3.141592654 defenses 7,118 7,121 7,125 10,121 13,125 angle_bits 400921fb54442d18
 113,85 natural choke 2 centroid 3598,2915 small - medium - angle 3.926990817 defenses 114,88 117,85 117,88 angle_bits 400f6a7a2955385e
 111,36 natural choke 31 centroid 3534,1347 small - medium - angle 5.497787144 defenses 112,39 115,36 115,39 angle_bits 4015fdbbe9bba775
 8,43 natural choke 29 centroid 348,1233 small - medium - angle 7.853981634 defenses 6,41 6,44 9,41 angle_bits 401f6a7a2955385e
@@ -30,9 +30,9 @@ stations 12
 42,90 choke - centroid 1544,2996 small - medium - angle 0.000000000 defenses 43,88 45,86 46,88 46,91 angle_bits 0000000000000000
 75,29 choke - centroid 2360,908 small - medium - angle 0.000000000 defenses 73,29 76,32 78,36 84,36 angle_bits 0000000000000000
 39,33 choke - centroid 1512,1060 small - medium - angle 0.000000000 defenses 40,36 43,33 43,36 47,40 angle_bits 0000000000000000
-blocks 109
-4,12 size 8 5 center 132,384 small 4,12 | medium 6,12 9,12 | large 4,14 8,14 | wide 
-4,19 size 8 5 center 132,608 small 4,19 | medium 6,19 9,19 | large 4,21 8,21 | wide 
+blocks 106
+105,3 size 8 5 center 3364,96 small 105,3 | medium 107,3 110,3 | large 105,5 109,5 | wide 
+119,13 size 8 5 center 3812,416 small 119,13 | medium 121,13 124,13 | large 119,15 123,15 | wide 
 109,100 size 18 6 center 3497,3200 small 117,101 117,103 | medium  | large 109,100 109,103 113,100 113,103 119,100 119,103 123,100 123,103 | wide 
 109,108 size 18 6 center 3497,3456 small 117,109 117,111 | medium  | large 109,108 109,111 113,108 113,111 119,108 119,111 123,108 123,111 | wide 
 102,102 size 5 4 center 3266,3264 small 102,102 102,104 | medium 104,102 104,104 | large  | wide 
@@ -40,24 +40,25 @@ blocks 109
 105,121 size 5 4 center 3362,3872 small 105,121 105,123 | medium 107,121 107,123 | large  | wide 
 99,118 size 5 4 center 3170,3776 small 99,118 99,120 | medium 101,118 101,120 | large  | wide 
 88,109 size 5 4 center 2818,3488 small 88,109 88,111 | medium 90,109 90,111 | large  | wide 
-120,96 size 5 2 center 3842,3072 small 120,96 | medium 122,96 | large  | wide 
+96,101 size 5 2 center 3074,3232 small 96,101 | medium 98,101 | large  | wide 
 99,123 size 5 2 center 3170,3936 small 99,123 | medium 101,123 | large  | wide 
-111,17 size 16 5 center 3560,544 small 111,17 119,17 | medium 113,17 116,17 121,17 124,17 | large 111,19 115,19 119,19 123,19 | wide 
 117,29 size 10 6 center 3749,928 small 121,30 121,32 | medium  | large 117,29 117,32 123,29 123,32 | wide 
-103,2 size 10 6 center 3301,64 small 107,3 107,5 | medium  | large 103,2 103,5 109,2 109,5 | wide 
-108,12 size 5 4 center 3458,384 small 108,12 108,14 | medium 110,12 110,14 | large  | wide 
+117,21 size 10 6 center 3749,672 small 121,22 121,24 | medium  | large 117,21 117,24 123,21 123,24 | wide 
+110,18 size 5 4 center 3522,576 small 110,18 110,20 | medium 112,18 112,20 | large  | wide 
+110,13 size 5 4 center 3522,416 small 110,13 110,15 | medium 112,13 112,15 | large  | wide 
+98,2 size 5 4 center 3138,64 small 98,2 98,4 | medium 100,2 100,4 | large  | wide 
 88,11 size 5 4 center 2818,352 small 88,11 88,13 | medium 90,11 90,13 | large  | wide 
-119,25 size 5 2 center 3810,800 small 119,25 | medium 121,25 | large  | wide 
 110,27 size 5 2 center 3522,864 small 110,27 | medium 112,27 | large  | wide 
-119,14 size 5 2 center 3810,448 small 119,14 | medium 121,14 | large  | wide 
-96,3 size 5 2 center 3074,96 small 96,3 | medium 98,3 | large  | wide 
+108,10 size 5 2 center 3458,320 small 108,10 | medium 110,10 | large  | wide 
 84,6 size 5 2 center 2690,192 small 84,6 | medium 86,6 | large  | wide 
-21,22 size 8 5 center 676,704 small 21,22 | medium 23,22 26,22 | large 21,24 25,24 | wide 
+3,15 size 18 6 center 105,480 small 11,16 11,18 | medium  | large 3,15 3,18 7,15 7,18 13,15 13,18 17,15 17,18 | wide 
+23,23 size 8 5 center 740,736 small 23,23 | medium 25,23 28,23 | large 23,25 27,25 | wide 
 16,1 size 8 5 center 516,32 small 16,1 | medium 18,1 21,1 | large 16,3 20,3 | wide 
-1,32 size 5 8 center 34,1025 small 1,35 | medium 3,35 | large 1,32 1,37 | wide 
-14,13 size 5 8 center 450,417 small 14,16 | medium 16,16 | large 14,13 14,18 | wide 
-2,26 size 5 4 center 66,832 small 2,26 2,28 | medium 4,26 4,28 | large  | wide 
-34,12 size 5 2 center 1090,384 small 34,12 | medium 36,12 | large  | wide 
+2,30 size 5 4 center 66,960 small 2,30 2,32 | medium 4,30 4,32 | large  | wide 
+2,25 size 5 4 center 66,800 small 2,25 2,27 | medium 4,25 4,27 | large  | wide 
+11,9 size 5 4 center 354,288 small 11,9 11,11 | medium 13,9 13,11 | large  | wide 
+27,30 size 5 2 center 866,960 small 27,30 | medium 29,30 | large  | wide 
+33,12 size 5 2 center 1058,384 small 33,12 | medium 35,12 | large  | wide 
 15,119 size 16 5 center 488,3808 small 15,119 23,119 | medium 17,119 20,119 25,119 28,119 | large 15,121 19,121 23,121 27,121 | wide 
 10,109 size 10 6 center 325,3488 small 14,110 14,112 | medium  | large 10,109 10,112 16,109 16,112 | wide 
 1,101 size 8 5 center 36,3232 small 1,101 | medium 3,101 6,101 | large 1,103 5,103 | wide 
@@ -66,6 +67,8 @@ blocks 109
 13,104 size 5 2 center 418,3328 small 13,104 | medium 15,104 | large  | wide 
 22,116 size 5 2 center 706,3712 small 22,116 | medium 24,116 | large  | wide 
 45,124 size 5 2 center 1442,3968 small 45,124 | medium 47,124 | large  | wide 
+51,124 size 5 2 center 1634,3968 small 51,124 | medium 53,124 | large  | wide 
+57,124 size 5 2 center 1826,3968 small 57,124 | medium 59,124 | large  | wide 
 126,124 size 2 2 center 4033,3969 small 126,124 | medium  | large  | wide 
 124,124 size 2 2 center 3969,3969 small 124,124 | medium  | large  | wide 
 121,125 size 2 2 center 3873,4001 small 121,125 | medium  | large  | wide 
@@ -78,46 +81,42 @@ blocks 109
 93,109 size 2 2 center 2977,3489 small 93,109 | medium  | large  | wide 
 88,107 size 2 2 center 2817,3425 small 88,107 | medium  | large  | wide 
 95,109 size 2 2 center 3041,3489 small 95,109 | medium  | large  | wide 
-97,109 size 2 2 center 3105,3489 small 97,109 | medium  | large  | wide 
 90,107 size 2 2 center 2881,3425 small 90,107 | medium  | large  | wide 
+97,109 size 2 2 center 3105,3489 small 97,109 | medium  | large  | wide 
 92,107 size 2 2 center 2945,3425 small 92,107 | medium  | large  | wide 
 94,107 size 2 2 center 3009,3425 small 94,107 | medium  | large  | wide 
 126,0 size 2 2 center 4033,1 small 126,0 | medium  | large  | wide 
 124,0 size 2 2 center 3969,1 small 124,0 | medium  | large  | wide 
 126,2 size 2 2 center 4033,65 small 126,2 | medium  | large  | wide 
 119,0 size 2 2 center 3809,1 small 119,0 | medium  | large  | wide 
-117,0 size 2 2 center 3745,1 small 117,0 | medium  | large  | wide 
-126,4 size 2 2 center 4033,129 small 126,4 | medium  | large  | wide 
 86,0 size 2 2 center 2753,1 small 86,0 | medium  | large  | wide 
 88,0 size 2 2 center 2817,1 small 88,0 | medium  | large  | wide 
 84,1 size 2 2 center 2689,33 small 84,1 | medium  | large  | wide 
 82,2 size 2 2 center 2625,65 small 82,2 | medium  | large  | wide 
 80,3 size 2 2 center 2561,97 small 80,3 | medium  | large  | wide 
 78,4 size 2 2 center 2497,129 small 78,4 | medium  | large  | wide 
-76,5 size 2 2 center 2433,161 small 76,5 | medium  | large  | wide 
 86,2 size 2 2 center 2753,65 small 86,2 | medium  | large  | wide 
 84,3 size 2 2 center 2689,97 small 84,3 | medium  | large  | wide 
 82,4 size 2 2 center 2625,129 small 82,4 | medium  | large  | wide 
 80,5 size 2 2 center 2561,161 small 80,5 | medium  | large  | wide 
 86,4 size 2 2 center 2753,129 small 86,4 | medium  | large  | wide 
 88,4 size 2 2 center 2817,129 small 88,4 | medium  | large  | wide 
-114,33 size 2 2 center 3649,1057 small 114,33 | medium  | large  | wide 
+82,6 size 2 2 center 2625,193 small 82,6 | medium  | large  | wide 
 0,0 size 2 2 center 1,1 small 0,0 | medium  | large  | wide 
 5,0 size 2 2 center 161,1 small 5,0 | medium  | large  | wide 
 7,0 size 2 2 center 225,1 small 7,0 | medium  | large  | wide 
 9,0 size 2 2 center 289,1 small 9,0 | medium  | large  | wide 
 0,4 size 2 2 center 1,129 small 0,4 | medium  | large  | wide 
 11,0 size 2 2 center 353,1 small 11,0 | medium  | large  | wide 
-13,0 size 2 2 center 417,1 small 13,0 | medium  | large  | wide 
-24,0 size 2 2 center 769,1 small 24,0 | medium  | large  | wide 
 36,10 size 2 2 center 1153,321 small 36,10 | medium  | large  | wide 
+38,11 size 2 2 center 1217,353 small 38,11 | medium  | large  | wide 
 40,12 size 2 2 center 1281,385 small 40,12 | medium  | large  | wide 
-38,14 size 2 2 center 1217,449 small 38,14 | medium  | large  | wide 
-32,13 size 2 2 center 1025,417 small 32,13 | medium  | large  | wide 
+38,13 size 2 2 center 1217,417 small 38,13 | medium  | large  | wide 
 36,14 size 2 2 center 1153,449 small 36,14 | medium  | large  | wide 
+38,15 size 2 2 center 1217,481 small 38,15 | medium  | large  | wide 
 34,14 size 2 2 center 1089,449 small 34,14 | medium  | large  | wide 
-38,16 size 2 2 center 1217,513 small 38,16 | medium  | large  | wide 
 36,16 size 2 2 center 1153,513 small 36,16 | medium  | large  | wide 
+38,17 size 2 2 center 1217,545 small 38,17 | medium  | large  | wide 
 34,16 size 2 2 center 1089,513 small 34,16 | medium  | large  | wide 
 0,124 size 2 2 center 1,3969 small 0,124 | medium  | large  | wide 
 2,124 size 2 2 center 65,3969 small 2,124 | medium  | large  | wide 
@@ -126,8 +125,8 @@ blocks 109
 0,122 size 2 2 center 1,3905 small 0,122 | medium  | large  | wide 
 46,122 size 2 2 center 1473,3905 small 46,122 | medium  | large  | wide 
 4,123 size 2 2 center 129,3937 small 4,123 | medium  | large  | wide 
-44,122 size 2 2 center 1409,3905 small 44,122 | medium  | large  | wide 
 2,122 size 2 2 center 65,3905 small 2,122 | medium  | large  | wide 
+44,122 size 2 2 center 1409,3905 small 44,122 | medium  | large  | wide 
 42,122 size 2 2 center 1345,3905 small 42,122 | medium  | large  | wide 
 44,120 size 2 2 center 1409,3841 small 44,120 | medium  | large  | wide 
 40,121 size 2 2 center 1281,3873 small 40,121 | medium  | large  | wide 
@@ -138,10 +137,7 @@ blocks 109
 38,118 size 2 2 center 1217,3777 small 38,118 | medium  | large  | wide 
 40,117 size 2 2 center 1281,3745 small 40,117 | medium  | large  | wide 
 36,118 size 2 2 center 1153,3777 small 36,118 | medium  | large  | wide 
-38,116 size 2 2 center 1217,3713 small 38,116 | medium  | large  | wide 
-36,116 size 2 2 center 1153,3713 small 36,116 | medium  | large  | wide 
-walls 1
-angle 7.853981634 small 12,43 | medium 15,40 | large 15,44 | openings  | defenses 0: 10,46 10,48 12,41 12,45 12,47 12,49 / 1: 12,41 12,45 / 2: 12,47 12,49 / 3: 10,46 10,48 | choke 29 area 10 angle_bits 401f6a7a2955385e
+walls 0
 searches
 37 mode 3 from 78,86: bc62ce822c3ff5e7
 37 mode 3 from 42,90: 6ee0302c82422681

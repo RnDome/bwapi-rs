@@ -2,7 +2,7 @@ answers bweb 1
 map scbw/(2)Boxer.scm
 race 2
 used 148 17f9dbc7fe888de5
-reserved 1237 7f9303aeb6900ec4
+reserved 1205 287d56fdc1ddcac4
 used at stage 0 148 17f9dbc7fe888de5
 reserved at stage 0 148 991abfa44f323de5
 used at stage 1 148 17f9dbc7fe888de5
@@ -30,14 +30,15 @@ blocks 26
 13,70 size 8 5 center 420,2240 small 13,70 | medium 15,70 18,70 | large 13,72 17,72 | wide 
 14,77 size 8 5 center 452,2464 small 14,77 | medium 16,77 19,77 | large 14,79 18,79 | wide 
 26,79 size 18 6 center 841,2528 small 34,80 34,82 | medium  | large 26,79 26,82 30,79 30,82 36,79 36,82 40,79 40,82 | wide 
-26,73 size 5 4 center 834,2336 small 26,73 26,75 | medium 28,73 28,75 | large  | wide 
+27,73 size 5 4 center 866,2336 small 27,73 27,75 | medium 29,73 29,75 | large  | wide 
 14,65 size 5 4 center 450,2080 small 14,65 14,67 | medium 16,65 16,67 | large  | wide 
 7,80 size 5 4 center 226,2560 small 7,80 7,82 | medium 9,80 9,82 | large  | wide 
 8,62 size 5 4 center 258,1984 small 8,62 8,64 | medium 10,62 10,64 | large  | wide 
-75,12 size 16 5 center 2408,384 small 75,12 83,12 | medium 77,12 80,12 85,12 88,12 | large 75,14 79,14 83,14 87,14 | wide 
-71,19 size 10 6 center 2277,608 small 75,20 75,22 | medium  | large 71,19 71,22 77,19 77,22 | wide 
+72,19 size 10 6 center 2309,608 small 76,20 76,22 | medium  | large 72,19 72,22 78,19 78,22 | wide 
+78,12 size 8 5 center 2500,384 small 78,12 | medium 80,12 83,12 | large 78,14 82,14 | wide 
 85,31 size 8 5 center 2724,992 small 85,31 | medium 87,31 90,31 | large 85,33 89,33 | wide 
 77,27 size 5 4 center 2466,864 small 77,27 77,29 | medium 79,27 79,29 | large  | wide 
+88,13 size 5 4 center 2818,416 small 88,13 88,15 | medium 90,13 90,15 | large  | wide 
 0,82 size 2 2 center 1,2625 small 0,82 | medium  | large  | wide 
 0,80 size 2 2 center 1,2561 small 0,80 | medium  | large  | wide 
 0,57 size 2 2 center 1,1825 small 0,57 | medium  | large  | wide 
@@ -45,29 +46,28 @@ blocks 26
 2,83 size 2 2 center 65,2657 small 2,83 | medium  | large  | wide 
 94,13 size 2 2 center 3009,417 small 94,13 | medium  | large  | wide 
 94,15 size 2 2 center 3009,481 small 94,15 | medium  | large  | wide 
-92,12 size 2 2 center 2945,385 small 92,12 | medium  | large  | wide 
 94,17 size 2 2 center 3009,545 small 94,17 | medium  | large  | wide 
 94,19 size 2 2 center 3009,609 small 94,19 | medium  | large  | wide 
 94,37 size 2 2 center 3009,1185 small 94,37 | medium  | large  | wide 
-92,14 size 2 2 center 2945,449 small 92,14 | medium  | large  | wide 
 94,35 size 2 2 center 3009,1121 small 94,35 | medium  | large  | wide 
-94,23 size 2 2 center 3009,737 small 94,23 | medium  | large  | wide 
+90,11 size 2 2 center 2881,353 small 90,11 | medium  | large  | wide 
 94,33 size 2 2 center 3009,1057 small 94,33 | medium  | large  | wide 
+94,23 size 2 2 center 3009,737 small 94,23 | medium  | large  | wide 
 walls 0
 searches
-37 mode 3 from 47,38: 7f99ef55327fbad8
-37 mode 3 from 45,57: b33e252d611eb526
-37 mode 3 from 84,76: b9055dc94e1c6801
-37 mode 3 from 8,17: deebe512ae8d2bee
-37 mode 3 from 7,70: 31a583f80703e6c2
-37 mode 3 from 85,23: ed96892bc8433d82
-37 mode 3 from 60,7: 98d90f6d463433ab
-37 mode 3 from 32,87: 54c31bfe79bd28b9
-66 mode 3 from 47,38: f3dd6442d91b7922
-66 mode 3 from 45,57: bdd5b06bb8148dab
-66 mode 3 from 84,76: 6f887b770bd4e2f3
-66 mode 3 from 8,17: df430967534ba338
-66 mode 3 from 7,70: 31e71c9a58ede7f6
-66 mode 3 from 85,23: 99e4a020c3f368b8
-66 mode 3 from 60,7: cbd111719150c967
-66 mode 3 from 32,87: 5a7fbee4beec22bd
+37 mode 3 from 47,38: 57abd672fe7bc2c4
+37 mode 3 from 45,57: 623f1addf9b42e1a
+37 mode 3 from 84,76: dc415b0f43cd9fbd
+37 mode 3 from 8,17: 5dc221beabc6d4ba
+37 mode 3 from 7,70: 5fc561ba2cb2c1ca
+37 mode 3 from 60,7: 942421ba5bcc546b
+37 mode 3 from 85,23: 25cacc914ed62046
+37 mode 3 from 32,87: 3af54bc3895cb39d
+66 mode 3 from 47,38: e9418003023aa902
+66 mode 3 from 45,57: 24e3f9287f172ee3
+66 mode 3 from 84,76: de0d48dda903bbeb
+66 mode 3 from 8,17: 734f33d0a00f1710
+66 mode 3 from 7,70: aaa7e323db27928a
+66 mode 3 from 60,7: eafd04f05267c767
+66 mode 3 from 85,23: 0dafa35cb365bffc
+66 mode 3 from 32,87: 3eadb2718c7d1e15

@@ -2,24 +2,24 @@ answers bweb 1
 map scbw/(4)Bridge Too Near.scm
 race 0
 used 224 a1c8c0ce67184b25
-reserved 1190 0528cd56ecd119c5
+reserved 1204 34bb05b69dc9e265
 used at stage 0 224 a1c8c0ce67184b25
 reserved at stage 0 224 0c3ccb515e9c2125
 used at stage 1 224 a1c8c0ce67184b25
 reserved at stage 1 755 0498f40ef40e84a4
 used at stage 2 224 a1c8c0ce67184b25
-reserved at stage 2 783 72f9ecb0f82cafc4
-placeable 156 9110 863a7617c57b6485
-placeable 109 8360 229ec5c3fb687445
-placeable 160 6910 8c2664d33b6eac65
-placeable 142 7631 9eb77f1ad7fddce4
-placeable 106 5870 ff06b57056bba465
-placeable 131 5870 ff06b57056bba465
-starting_main 5,19
-starting_natural 32,4
+reserved at stage 2 785 e1f4120988bd3524
+placeable 156 9098 d1d3699648536485
+placeable 109 8342 5207709ebb2c9945
+placeable 160 6874 a8c23d82a5cce125
+placeable 142 7604 87a53276a03be105
+placeable 106 5837 4f2495c1149820a4
+placeable 131 5837 4f2495c1149820a4
+starting_main 118,21
+starting_natural 117,73
 stations 12
 118,21 main choke 1 centroid 3844,594 small - medium - angle 5.497787144 defenses 119,19 121,28 122,19 122,22 angle_bits 4015fdbbe9bba775
-5,19 main choke 3 centroid 137,516 small - medium - angle 4.767855471 defenses 3,19 3,22 5,29 6,22 angle_bits 40131248b464f26a
+5,19 main choke 3 centroid 137,516 small - medium - angle 4.845567235 defenses 3,19 3,22 5,29 6,22 angle_bits 401361dc6096dad8
 116,108 main choke 6 centroid 3908,3661 small - medium - angle 3.926990817 defenses 110,116 116,116 117,111 120,108 120,111 angle_bits 400f6a7a2955385e
 15,112 main choke 7 centroid 356,3812 small - medium - angle 2.356194490 defenses 13,112 13,115 15,121 16,115 21,121 angle_bits 4002d97c7f3321d2
 76,6 natural choke 0 centroid 2325,333 small - medium - angle 1.570796327 defenses 74,6 74,9 angle_bits 3ff921fb54442d18
@@ -30,14 +30,14 @@ stations 12
 116,47 choke - centroid 3909,1517 small - medium - angle 0.000000000 defenses 117,50 120,47 120,50 angle_bits 0000000000000000
 68,116 choke - centroid 2208,3597 small - medium - angle 0.000000000 defenses 69,114 angle_bits 0000000000000000
 40,116 choke - centroid 1349,3645 small - medium - angle 0.000000000 defenses 38,116 38,119 41,119 angle_bits 0000000000000000
-blocks 34
-7,16 size 4 2 center 226,512 small  | medium  | large  | wide 7,16
-1,17 size 3 2 center 33,544 small  | medium 1,17 | large  | wide 
-8,23 size 3 2 center 257,736 small  | medium 8,23 | large  | wide 
-10,19 size 3 2 center 321,608 small  | medium 10,19 | large  | wide 
-0,19 size 3 2 center 1,608 small  | medium 0,19 | large  | wide 
-0,21 size 3 2 center 1,672 small  | medium 0,21 | large  | wide 
-6,24 size 2 2 center 193,769 small 6,24 | medium  | large  | wide 
+blocks 35
+117,25 size 4 2 center 3746,800 small  | medium  | large  | wide 117,25
+114,21 size 3 2 center 3649,672 small  | medium 114,21 | large  | wide 
+114,19 size 3 2 center 3649,608 small  | medium 114,19 | large  | wide 
+114,23 size 3 2 center 3649,736 small  | medium 114,23 | large  | wide 
+114,25 size 3 2 center 3649,800 small  | medium 114,25 | large  | wide 
+123,24 size 3 2 center 3937,768 small  | medium 123,24 | large  | wide 
+112,21 size 2 2 center 3585,673 small 112,21 | medium  | large  | wide 
 95,41 size 4 3 center 3042,1312 small  | medium  | large 95,41 | wide 
 97,37 size 4 3 center 3106,1184 small  | medium  | large 97,37 | wide 
 99,45 size 4 3 center 3170,1440 small  | medium  | large 99,45 | wide 
@@ -57,30 +57,31 @@ blocks 34
 94,83 size 4 3 center 3010,2656 small  | medium  | large 94,83 | wide 
 29,104 size 4 3 center 930,3328 small  | medium  | large 29,104 | wide 
 26,100 size 4 3 center 834,3200 small  | medium  | large 26,100 | wide 
-26,108 size 4 3 center 834,3456 small  | medium  | large 26,108 | wide 
 31,100 size 4 3 center 994,3200 small  | medium  | large 31,100 | wide 
 21,100 size 4 3 center 674,3200 small  | medium  | large 21,100 | wide 
-33,91 size 4 3 center 1058,2912 small  | medium  | large 33,91 | wide 
+19,104 size 4 3 center 610,3328 small  | medium  | large 19,104 | wide 
 39,97 size 4 3 center 1250,3104 small  | medium  | large 39,97 | wide 
+33,90 size 4 3 center 1058,2880 small  | medium  | large 33,90 | wide 
 42,101 size 4 3 center 1346,3232 small  | medium  | large 42,101 | wide 
 38,90 size 4 3 center 1218,2880 small  | medium  | large 38,90 | wide 
 47,101 size 4 3 center 1506,3232 small  | medium  | large 47,101 | wide 
+29,82 size 4 3 center 930,2624 small  | medium  | large 29,82 | wide 
 walls 1
-angle 7.068583471 small  | medium 34,8 | large 32,10 | openings  | defenses 0: 32,7 35,6 38,1 / 1: 35,6 / 3: 32,7 38,1 | choke 2 area 8 angle_bits 401c463abeccb2bb
+angle 5.497787144 small  | medium 114,76 | large 111,73 | openings  | defenses 0: 113,70 115,74 117,76 119,76 / 1: 117,76 / 2: 115,74 / 3: 113,70 119,76 | choke 5 area 6 angle_bits 4015fdbbe9bba775
 searches
-37 mode 3 from 118,21: bc814fcef2d0bee9
-37 mode 3 from 5,19: 34d1e879b7e5d1d7
-37 mode 3 from 116,108: 93226d7737bc50d5
-37 mode 3 from 15,112: 21572d66dcec3994
-37 mode 3 from 6,82: bd5deaf76c037b64
-37 mode 3 from 117,73: 720a89cb6a87ee7e
-37 mode 3 from 32,4: 54ae8d9e6162468b
-37 mode 3 from 7,59: ab0c262759a1d225
-66 mode 3 from 118,21: ab0c262759a1d225
-66 mode 3 from 5,19: ab0c262759a1d225
-66 mode 3 from 116,108: ab0c262759a1d225
-66 mode 3 from 15,112: ab0c262759a1d225
-66 mode 3 from 6,82: ab0c262759a1d225
-66 mode 3 from 117,73: ab0c262759a1d225
-66 mode 3 from 32,4: ab0c262759a1d225
-66 mode 3 from 7,59: ab0c262759a1d225
+37 mode 3 from 118,21: 2645a5c3a41142cf
+37 mode 3 from 5,19: 954a175ee7980904
+37 mode 3 from 116,108: 0e5694c0b83ffabd
+37 mode 3 from 15,112: b3f0376d0329bda6
+37 mode 3 from 117,73: 1383c17c36467313
+37 mode 3 from 6,82: 6b9c6426cbc20fd7
+37 mode 3 from 32,4: 482f97f77cac360e
+37 mode 3 from 76,6: 3bce3653c4473b8d
+66 mode 3 from 118,21: 7aeaa757e97eb395
+66 mode 3 from 5,19: b99ef2d161d49020
+66 mode 3 from 116,108: 4ab779801efded64
+66 mode 3 from 15,112: e7d10d1f5f4a965a
+66 mode 3 from 117,73: 09731d339250bcd3
+66 mode 3 from 6,82: 4d15c04c7dc8194c
+66 mode 3 from 32,4: 5da117d87dcb6183
+66 mode 3 from 76,6: 493da913d1e5cc4d
