@@ -1,0 +1,79 @@
+answers bweb 1
+map scbw/(4)Sanctuary.scx
+race 0
+used 236 dbd6e90ff17a1065
+reserved 1122 9c01a7f87abd96a5
+used at stage 0 236 dbd6e90ff17a1065
+reserved at stage 0 236 26d63584f5e00865
+used at stage 1 236 dbd6e90ff17a1065
+reserved at stage 1 742 ff52e2f969abe125
+used at stage 2 236 dbd6e90ff17a1065
+reserved at stage 2 796 2864924212c06725
+placeable 156 8987 74cebdbaa68ff204
+placeable 109 8229 be79f608ae56d824
+placeable 160 6804 265f37bc2772c0e5
+placeable 142 7452 0e90073db8f70c05
+placeable 106 5723 12f04e4a2e77e644
+placeable 131 5723 12f04e4a2e77e644
+starting_main 20,45
+starting_natural 20,15
+stations 12
+20,45 main choke 7 centroid 795,1636 small - medium - angle 3.926990817 defenses 21,48 24,45 24,48 angle_bits 400f6a7a2955385e
+20,83 main choke 8 centroid 795,2555 small - medium - angle 6.283185307 defenses 21,81 24,81 24,84 angle_bits 401921fb54442d18
+103,83 main choke 9 centroid 3259,2555 small - medium - angle 6.283185307 defenses 101,81 101,84 104,81 angle_bits 401921fb54442d18
+103,45 main choke 11 centroid 3259,1636 small - medium - angle 3.141592654 defenses 101,45 101,48 104,48 angle_bits 400921fb54442d18
+20,15 natural choke 10 centroid 530,434 small - medium - angle 7.068583471 defenses 18,13 18,16 21,13 angle_bits 401c463abeccb2bb
+20,113 natural choke 2 centroid 530,3757 small - medium - angle 1.963495408 defenses 18,113 18,116 21,116 angle_bits 3fff6a7a2955385e
+107,114 natural choke 17 centroid 3661,3817 small - medium - angle 4.712388980 defenses 108,117 111,114 111,117 angle_bits 4012d97c7f3321d2
+108,15 natural choke 16 centroid 3693,434 small - medium - angle 1.963495408 defenses 109,13 112,13 112,16 angle_bits 3fff6a7a2955385e
+62,25 choke - centroid 2101,1008 small - medium - angle 0.000000000 defenses 63,28 66,25 66,28 angle_bits 0000000000000000
+61,103 choke - centroid 1987,3187 small - medium - angle 0.000000000 defenses 59,101 59,104 62,101 angle_bits 0000000000000000
+38,63 choke - centroid 1106,2157 small - medium - angle 0.000000000 defenses 35,70 36,63 36,66 39,66 41,70 angle_bits 0000000000000000
+82,63 choke - centroid 2861,1970 small - medium - angle 0.000000000 defenses 81,59 83,61 86,61 86,64 angle_bits 0000000000000000
+blocks 27
+20,42 size 4 2 center 642,1344 small  | medium  | large  | wide 20,42
+16,45 size 3 2 center 513,1440 small  | medium 16,45 | large  | wide 
+17,42 size 3 2 center 545,1344 small  | medium 17,42 | large  | wide 
+16,47 size 3 2 center 513,1504 small  | medium 16,47 | large  | wide 
+17,49 size 3 2 center 545,1568 small  | medium 17,49 | large  | wide 
+20,40 size 3 2 center 641,1280 small  | medium 20,40 | large  | wide 
+24,42 size 2 2 center 769,1345 small 24,42 | medium  | large  | wide 
+17,36 size 4 3 center 546,1152 small  | medium  | large 17,36 | wide 
+12,37 size 4 3 center 386,1184 small  | medium  | large 12,37 | wide 
+15,32 size 4 3 center 482,1024 small  | medium  | large 15,32 | wide 
+12,41 size 4 3 center 386,1312 small  | medium  | large 12,41 | wide 
+7,37 size 4 3 center 226,1184 small  | medium  | large 7,37 | wide 
+19,91 size 4 3 center 610,2912 small  | medium  | large 19,91 | wide 
+19,95 size 4 3 center 610,3040 small  | medium  | large 19,95 | wide 
+14,91 size 4 3 center 450,2912 small  | medium  | large 14,91 | wide 
+14,87 size 4 3 center 450,2784 small  | medium  | large 14,87 | wide 
+14,83 size 4 3 center 450,2656 small  | medium  | large 14,83 | wide 
+105,91 size 4 3 center 3362,2912 small  | medium  | large 105,91 | wide 
+105,95 size 4 3 center 3362,3040 small  | medium  | large 105,95 | wide 
+100,91 size 4 3 center 3202,2912 small  | medium  | large 100,91 | wide 
+110,91 size 4 3 center 3522,2912 small  | medium  | large 110,91 | wide 
+109,87 size 4 3 center 3490,2784 small  | medium  | large 109,87 | wide 
+107,36 size 4 3 center 3426,1152 small  | medium  | large 107,36 | wide 
+107,32 size 4 3 center 3426,1024 small  | medium  | large 107,32 | wide 
+107,40 size 4 3 center 3426,1280 small  | medium  | large 107,40 | wide 
+112,38 size 4 3 center 3586,1216 small  | medium  | large 112,38 | wide 
+102,38 size 4 3 center 3266,1216 small  | medium  | large 102,38 | wide 
+walls 1
+angle 7.068583471 small  | medium 24,18 | large 22,20 | openings  | defenses 0: 18,20 18,22 20,18 20,20 22,18 24,14 24,16 26,12 26,14 / 1: 22,18 / 2: 18,22 20,20 24,16 26,14 / 3: 18,20 20,18 24,14 26,12 | choke 10 area 6 angle_bits 401c463abeccb2bb
+searches
+37 mode 3 from 62,25: 81e01d0f4a74e281
+37 mode 3 from 61,103: 5a1497eda9c6d170
+37 mode 3 from 20,45: c1cf1c95767e66a2
+37 mode 3 from 20,83: 70795730fcd199b7
+37 mode 3 from 103,83: f3d632b02a3f1c93
+37 mode 3 from 20,15: 9415562e7ff463a5
+37 mode 3 from 103,45: 84b8ba8ca13859f4
+37 mode 3 from 38,63: 639c875a53e17965
+66 mode 3 from 62,25: daa14ebd199ae809
+66 mode 3 from 61,103: 33559ce4eeb805c6
+66 mode 3 from 20,45: 72553b1c4c0c90e2
+66 mode 3 from 20,83: ad82f5ed33ff913a
+66 mode 3 from 103,83: e09028dcc11bf791
+66 mode 3 from 20,15: 2f06c991c57f172b
+66 mode 3 from 103,45: 5868dfd66332722f
+66 mode 3 from 38,63: d352e10c40e62e21

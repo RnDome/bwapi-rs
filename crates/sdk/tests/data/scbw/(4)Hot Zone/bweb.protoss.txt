@@ -1,0 +1,112 @@
+answers bweb 1
+map scbw/(4)Hot Zone.scx
+race 2
+used 280 17e20be7495527a5
+reserved 2506 f5d8ee96730cd445
+used at stage 0 280 17e20be7495527a5
+reserved at stage 0 280 234a1bce9a2a9da5
+used at stage 1 280 17e20be7495527a5
+reserved at stage 1 981 bb2bc3eac0aa2904
+used at stage 2 280 17e20be7495527a5
+reserved at stage 2 1036 6a4b9888c99fc605
+placeable 156 9364 23438a5df5bb7f05
+placeable 109 8641 d4a13fb890cd8b84
+placeable 160 7111 469dbfd8a5259144
+placeable 142 7851 3f8371fe5ebb9884
+placeable 106 5935 eb8b6cfdca5fbc84
+placeable 131 5935 eb8b6cfdca5fbc84
+starting_main 9,16
+starting_natural 46,21
+stations 18
+115,119 main choke 0 centroid 3899,3963 small - medium - angle 3.926990817 defenses 116,122 119,119 119,122 angle_bits 400f6a7a2955385e
+9,16 main choke 5 centroid 196,448 small - medium - angle 7.853981634 defenses 7,14 7,17 10,14 angle_bits 401f6a7a2955385e
+115,7 main choke 10 centroid 3899,160 small - medium - angle 4.712388980 defenses 116,5 119,5 119,8 angle_bits 4012d97c7f3321d2
+9,118 main choke 12 centroid 196,3936 small - medium - angle 2.356194490 defenses 7,118 7,121 10,121 angle_bits 4002d97c7f3321d2
+80,104 natural choke 4 centroid 2419,3376 small - medium - angle 3.141592654 defenses 78,102 78,105 81,102 angle_bits 400921fb54442d18
+46,21 natural choke 9 centroid 1740,720 small - medium - angle 6.283185307 defenses 47,19 50,19 50,22 angle_bits 401921fb54442d18
+80,19 natural choke 16 centroid 2419,656 small - medium - angle 7.068583471 defenses 78,17 78,20 81,17 angle_bits 401c463abeccb2bb
+6,97 natural choke 11 centroid 164,2994 small - medium - angle 7.853981634 defenses 4,95 4,98 7,95 angle_bits 401f6a7a2955385e
+48,105 choke - centroid 1804,3408 small - medium - angle 0.000000000 defenses 49,103 52,103 52,106 angle_bits 0000000000000000
+62,89 choke - centroid 1925,2741 small - medium - angle 0.000000000 defenses 60,87 60,90 63,87 angle_bits 0000000000000000
+116,49 choke - centroid 3584,1708 small - medium - angle 0.000000000 defenses 114,49 114,52 115,56 117,52 angle_bits 0000000000000000
+62,34 choke - centroid 2170,1290 small - medium - angle 0.000000000 defenses 63,37 66,34 66,37 angle_bits 0000000000000000
+116,27 choke 15 centroid 3867,1069 small - medium - angle 1.963495408 defenses 111,34 117,30 120,27 120,30 angle_bits 3fff6a7a2955385e
+7,37 choke 6 centroid 196,1074 small - medium - angle 1.178097245 defenses 5,35 5,38 8,33 8,35 14,33 angle_bits 3ff2d97c7f3321d2
+117,86 choke 2 centroid 3899,2957 small - medium - angle 4.712388980 defenses 112,93 118,89 121,86 121,89 angle_bits 4012d97c7f3321d2
+62,62 choke - centroid 1984,2048 small - medium - angle 0.000000000 defenses 60,60 60,63 63,60 68,58 angle_bits 0000000000000000
+46,57 choke - centroid 1488,2048 small - medium - angle 0.000000000 defenses 44,60 47,60 angle_bits 0000000000000000
+3,67 choke - centroid 368,2196 small - medium - angle 0.000000000 defenses 4,65 7,65 7,68 angle_bits 0000000000000000
+blocks 54
+9,21 size 8 5 center 292,672 small 9,21 | medium 11,21 14,21 | large 9,23 13,23 | wide 
+15,15 size 8 5 center 484,480 small 15,15 | medium 17,15 20,15 | large 15,17 19,17 | wide 
+105,102 size 18 6 center 3369,3264 small 113,103 113,105 | medium  | large 105,102 105,105 109,102 109,105 115,102 115,105 119,102 119,105 | wide 
+107,110 size 18 6 center 3433,3520 small 115,111 115,113 | medium  | large 107,110 107,113 111,110 111,113 117,110 117,113 121,110 121,113 | wide 
+107,118 size 5 4 center 3426,3776 small 107,118 107,120 | medium 109,118 109,120 | large  | wide 
+105,123 size 5 2 center 3362,3936 small 105,123 | medium 107,123 | large  | wide 
+21,23 size 18 6 center 681,736 small 29,24 29,26 | medium  | large 21,23 21,26 25,23 25,26 31,23 31,26 35,23 35,26 | wide 
+22,10 size 5 4 center 706,320 small 22,10 22,12 | medium 24,10 24,12 | large  | wide 
+16,10 size 5 4 center 514,320 small 16,10 16,12 | medium 18,10 18,12 | large  | wide 
+2,22 size 5 4 center 66,704 small 2,22 2,24 | medium 4,22 4,24 | large  | wide 
+3,7 size 5 4 center 98,224 small 3,7 3,9 | medium 5,7 5,9 | large  | wide 
+93,10 size 18 6 center 2985,320 small 101,11 101,13 | medium  | large 93,10 93,13 97,10 97,13 103,10 103,13 107,10 107,13 | wide 
+97,3 size 16 5 center 3112,96 small 97,3 105,3 | medium 99,3 102,3 107,3 110,3 | large 97,5 101,5 105,5 109,5 | wide 
+113,12 size 5 4 center 3618,384 small 113,12 113,14 | medium 115,12 115,14 | large  | wide 
+119,13 size 5 4 center 3810,416 small 119,13 119,15 | medium 121,13 121,15 | large  | wide 
+15,111 size 16 5 center 488,3552 small 15,111 23,111 | medium 17,111 20,111 25,111 28,111 | large 15,113 19,113 23,113 27,113 | wide 
+15,118 size 16 5 center 488,3776 small 15,118 23,118 | medium 17,118 20,118 25,118 28,118 | large 15,120 19,120 23,120 27,120 | wide 
+5,111 size 8 5 center 164,3552 small 5,111 | medium 7,111 10,111 | large 5,113 9,113 | wide 
+126,124 size 2 2 center 4033,3969 small 126,124 | medium  | large  | wide 
+124,124 size 2 2 center 3969,3969 small 124,124 | medium  | large  | wide 
+126,122 size 2 2 center 4033,3905 small 126,122 | medium  | large  | wide 
+126,120 size 2 2 center 4033,3841 small 126,120 | medium  | large  | wide 
+124,121 size 2 2 center 3969,3873 small 124,121 | medium  | large  | wide 
+126,118 size 2 2 center 4033,3777 small 126,118 | medium  | large  | wide 
+126,116 size 2 2 center 4033,3713 small 126,116 | medium  | large  | wide 
+122,120 size 2 2 center 3905,3841 small 122,120 | medium  | large  | wide 
+114,125 size 2 2 center 3649,4001 small 114,125 | medium  | large  | wide 
+126,114 size 2 2 center 4033,3649 small 126,114 | medium  | large  | wide 
+112,125 size 2 2 center 3585,4001 small 112,125 | medium  | large  | wide 
+0,4 size 2 2 center 1,129 small 0,4 | medium  | large  | wide 
+0,6 size 2 2 center 1,193 small 0,6 | medium  | large  | wide 
+2,5 size 2 2 center 65,161 small 2,5 | medium  | large  | wide 
+0,8 size 2 2 center 1,257 small 0,8 | medium  | large  | wide 
+0,10 size 2 2 center 1,321 small 0,10 | medium  | large  | wide 
+126,0 size 2 2 center 4033,1 small 126,0 | medium  | large  | wide 
+126,2 size 2 2 center 4033,65 small 126,2 | medium  | large  | wide 
+124,0 size 2 2 center 3969,1 small 124,0 | medium  | large  | wide 
+126,4 size 2 2 center 4033,129 small 126,4 | medium  | large  | wide 
+124,2 size 2 2 center 3969,65 small 124,2 | medium  | large  | wide 
+126,6 size 2 2 center 4033,193 small 126,6 | medium  | large  | wide 
+122,0 size 2 2 center 3905,1 small 122,0 | medium  | large  | wide 
+126,8 size 2 2 center 4033,257 small 126,8 | medium  | large  | wide 
+120,0 size 2 2 center 3841,1 small 120,0 | medium  | large  | wide 
+0,124 size 2 2 center 1,3969 small 0,124 | medium  | large  | wide 
+0,122 size 2 2 center 1,3905 small 0,122 | medium  | large  | wide 
+2,124 size 2 2 center 65,3969 small 2,124 | medium  | large  | wide 
+0,120 size 2 2 center 1,3841 small 0,120 | medium  | large  | wide 
+0,118 size 2 2 center 1,3777 small 0,118 | medium  | large  | wide 
+5,125 size 2 2 center 161,4001 small 5,125 | medium  | large  | wide 
+2,120 size 2 2 center 65,3841 small 2,120 | medium  | large  | wide 
+0,116 size 2 2 center 1,3713 small 0,116 | medium  | large  | wide 
+0,114 size 2 2 center 1,3649 small 0,114 | medium  | large  | wide 
+7,125 size 2 2 center 225,4001 small 7,125 | medium  | large  | wide 
+0,112 size 2 2 center 1,3585 small 0,112 | medium  | large  | wide 
+walls 1
+angle 6.283185307 small 46,24 | medium 51,27 | large 47,27 | openings 54,27 | defenses 0: 40,22 40,24 42,22 42,24 44,22 44,24 48,24 50,22 50,24 / 1: 44,24 48,24 / 2: 40,24 42,24 50,24 / 3: 40,22 42,22 44,22 50,22 | choke 9 area 4 angle_bits 401921fb54442d18
+searches
+37 mode 3 from 115,119: 4c8dc063b2990d88
+37 mode 3 from 80,104: cdd38fa749c4053d
+37 mode 3 from 9,16: 1d0c99d6dbc53457
+37 mode 3 from 46,21: 753bb8a1b7eefc37
+37 mode 3 from 115,7: eee943a1daa29b55
+37 mode 3 from 48,105: bb48f6a7c7870fa2
+37 mode 3 from 62,89: ab0c262759a1d225
+37 mode 3 from 116,49: ab0c262759a1d225
+66 mode 3 from 115,119: ab0c262759a1d225
+66 mode 3 from 80,104: ab0c262759a1d225
+66 mode 3 from 9,16: ab0c262759a1d225
+66 mode 3 from 46,21: ab0c262759a1d225
+66 mode 3 from 115,7: ab0c262759a1d225
+66 mode 3 from 48,105: ab0c262759a1d225
+66 mode 3 from 62,89: ab0c262759a1d225
+66 mode 3 from 116,49: ab0c262759a1d225

@@ -1,0 +1,144 @@
+answers bweb 1
+map scbw/(4)Nightfall.scx
+race 2
+used 212 ab78655fd1005be5
+reserved 2873 4003590479d9c1a4
+used at stage 0 212 ab78655fd1005be5
+reserved at stage 0 212 a61fe14a6631e5e5
+used at stage 1 212 ab78655fd1005be5
+reserved at stage 1 614 59cd15348b7b2425
+used at stage 2 212 ab78655fd1005be5
+reserved at stage 2 614 59cd15348b7b2425
+placeable 156 6027 f6134d2d52025dc4
+placeable 109 5557 a1173d8ebf0f2984
+placeable 160 4601 712ef96275ebeca4
+placeable 142 5087 d0af4eb2ed35d884
+placeable 106 3629 cb8e10647ca787c4
+placeable 131 3629 cb8e10647ca787c4
+starting_main 46,119
+starting_natural 18,101
+stations 11
+82,51 main choke 2 centroid 2822,1566 small - medium - angle 3.926990817 defenses 83,49 86,49 86,52 angle_bits 400f6a7a2955385e
+8,73 main choke 1 centroid 214,2251 small - medium - angle 7.068583471 defenses 6,71 6,74 9,71 angle_bits 401c463abeccb2bb
+46,7 main choke 6 centroid 1641,139 small - medium - angle 7.068583471 defenses 47,5 50,5 50,8 angle_bits 401c463abeccb2bb
+46,119 main choke 0 centroid 1414,3976 small - medium - angle 3.926990817 defenses 44,119 44,122 47,122 angle_bits 400f6a7a2955385e
+73,21 natural choke - centroid 2544,598 small - medium - angle 0.000000000 defenses 74,19 77,19 77,22 angle_bits 0000000000000000
+18,101 natural choke - centroid 504,3406 small - medium - angle 0.000000000 defenses 16,101 16,104 19,104 angle_bits 0000000000000000
+73,21 natural choke - centroid 2544,598 small - medium - angle 0.000000000 defenses 74,19 77,19 77,22 angle_bits 0000000000000000
+18,101 natural choke - centroid 504,3406 small - medium - angle 0.000000000 defenses 16,101 16,104 19,104 angle_bits 0000000000000000
+77,93 choke - centroid 2664,3146 small - medium - angle 0.000000000 defenses 73,100 78,96 79,100 81,93 81,96 angle_bits 0000000000000000
+14,32 choke - centroid 376,946 small - medium - angle 0.000000000 defenses 12,30 12,33 15,30 20,28 angle_bits 0000000000000000
+46,63 choke - centroid 1412,1924 small - medium - angle 0.000000000 defenses 44,61 44,64 47,61 52,59 angle_bits 0000000000000000
+blocks 94
+52,119 size 8 5 center 1668,3808 small 52,119 | medium 54,119 57,119 | large 52,121 56,121 | wide 
+46,112 size 8 5 center 1476,3584 small 46,112 | medium 48,112 51,112 | large 46,114 50,114 | wide 
+73,56 size 18 6 center 2345,1792 small 81,57 81,59 | medium  | large 73,56 73,59 77,56 77,59 83,56 83,59 87,56 87,59 | wide 
+64,45 size 16 5 center 2056,1440 small 64,45 72,45 | medium 66,45 69,45 74,45 77,45 | large 64,47 68,47 72,47 76,47 | wide 
+81,81 size 10 6 center 2597,2592 small 85,82 85,84 | medium  | large 81,81 81,84 87,81 87,84 | wide 
+70,40 size 5 4 center 2242,1280 small 70,40 70,42 | medium 72,40 72,42 | large  | wide 
+66,52 size 5 4 center 2114,1664 small 66,52 66,54 | medium 68,52 68,54 | large  | wide 
+66,57 size 5 4 center 2114,1824 small 66,57 66,59 | medium 68,57 68,59 | large  | wide 
+66,62 size 5 4 center 2114,1984 small 66,62 66,64 | medium 68,62 68,64 | large  | wide 
+68,69 size 5 2 center 2178,2208 small 68,69 | medium 70,69 | large  | wide 
+66,72 size 5 2 center 2114,2304 small 66,72 | medium 68,72 | large  | wide 
+15,68 size 16 5 center 488,2176 small 15,68 23,68 | medium 17,68 20,68 25,68 28,68 | large 15,70 19,70 23,70 27,70 | wide 
+19,61 size 10 6 center 613,1952 small 23,62 23,64 | medium  | large 19,61 19,64 25,61 25,64 | wide 
+17,53 size 10 6 center 549,1696 small 21,54 21,56 | medium  | large 17,53 17,56 23,53 23,56 | wide 
+5,48 size 10 6 center 165,1536 small 9,49 9,51 | medium  | large 5,48 5,51 11,48 11,51 | wide 
+1,40 size 10 6 center 37,1280 small 5,41 5,43 | medium  | large 1,40 1,43 7,40 7,43 | wide 
+19,84 size 8 5 center 612,2688 small 19,84 | medium 21,84 24,84 | large 19,86 23,86 | wide 
+20,79 size 5 4 center 642,2528 small 20,79 20,81 | medium 22,79 22,81 | large  | wide 
+14,75 size 5 4 center 450,2400 small 14,75 14,77 | medium 16,75 16,77 | large  | wide 
+20,76 size 5 2 center 642,2432 small 20,76 | medium 22,76 | large  | wide 
+8,78 size 5 2 center 258,2496 small 8,78 | medium 10,78 | large  | wide 
+1,77 size 5 2 center 34,2464 small 1,77 | medium 3,77 | large  | wide 
+12,65 size 5 2 center 386,2080 small 12,65 | medium 14,65 | large  | wide 
+26,7 size 18 6 center 841,224 small 34,8 34,10 | medium  | large 26,7 26,10 30,7 30,10 36,7 36,10 40,7 40,10 | wide 
+62,18 size 10 6 center 1989,576 small 66,19 66,21 | medium  | large 62,18 62,21 68,18 68,21 | wide 
+16,3 size 8 8 center 516,97 small 18,6 20,6 | medium  | large 16,3 16,8 20,3 20,8 | wide 
+41,17 size 8 5 center 1316,544 small 41,17 | medium 43,17 46,17 | large 41,19 45,19 | wide 
+56,11 size 5 4 center 1794,352 small 56,11 56,13 | medium 58,11 58,13 | large  | wide 
+39,1 size 5 4 center 1250,32 small 39,1 39,3 | medium 41,1 41,3 | large  | wide 
+33,1 size 5 4 center 1058,32 small 33,1 33,3 | medium 35,1 35,3 | large  | wide 
+24,20 size 5 4 center 770,640 small 24,20 24,22 | medium 26,20 26,22 | large  | wide 
+24,15 size 5 4 center 770,480 small 24,15 24,17 | medium 26,15 26,17 | large  | wide 
+27,1 size 5 4 center 866,32 small 27,1 27,3 | medium 29,1 29,3 | large  | wide 
+50,13 size 5 2 center 1602,416 small 50,13 | medium 52,13 | large  | wide 
+62,115 size 16 5 center 1992,3680 small 62,115 70,115 | medium 64,115 67,115 72,115 75,115 | large 62,117 66,117 70,117 74,117 | wide 
+41,105 size 10 6 center 1317,3360 small 45,106 45,108 | medium  | large 41,105 41,108 47,105 47,108 | wide 
+39,113 size 5 4 center 1250,3616 small 39,113 39,115 | medium 41,113 41,115 | large  | wide 
+62,122 size 5 4 center 1986,3904 small 62,122 62,124 | medium 64,122 64,124 | large  | wide 
+94,87 size 2 2 center 3009,2785 small 94,87 | medium  | large  | wide 
+92,88 size 2 2 center 2945,2817 small 92,88 | medium  | large  | wide 
+90,89 size 2 2 center 2881,2849 small 90,89 | medium  | large  | wide 
+94,85 size 2 2 center 3009,2721 small 94,85 | medium  | large  | wide 
+92,86 size 2 2 center 2945,2753 small 92,86 | medium  | large  | wide 
+88,89 size 2 2 center 2817,2849 small 88,89 | medium  | large  | wide 
+94,83 size 2 2 center 3009,2657 small 94,83 | medium  | large  | wide 
+92,84 size 2 2 center 2945,2689 small 92,84 | medium  | large  | wide 
+94,81 size 2 2 center 3009,2593 small 94,81 | medium  | large  | wide 
+86,88 size 2 2 center 2753,2817 small 86,88 | medium  | large  | wide 
+92,82 size 2 2 center 2945,2625 small 92,82 | medium  | large  | wide 
+94,79 size 2 2 center 3009,2529 small 94,79 | medium  | large  | wide 
+92,80 size 2 2 center 2945,2561 small 92,80 | medium  | large  | wide 
+94,64 size 2 2 center 3009,2049 small 94,64 | medium  | large  | wide 
+94,62 size 2 2 center 3009,1985 small 94,62 | medium  | large  | wide 
+94,60 size 2 2 center 3009,1921 small 94,60 | medium  | large  | wide 
+92,64 size 2 2 center 2945,2049 small 92,64 | medium  | large  | wide 
+94,58 size 2 2 center 3009,1857 small 94,58 | medium  | large  | wide 
+0,37 size 2 2 center 1,1185 small 0,37 | medium  | large  | wide 
+2,36 size 2 2 center 65,1153 small 2,36 | medium  | large  | wide 
+0,47 size 2 2 center 1,1505 small 0,47 | medium  | large  | wide 
+0,49 size 2 2 center 1,1569 small 0,49 | medium  | large  | wide 
+2,47 size 2 2 center 65,1505 small 2,47 | medium  | large  | wide 
+0,51 size 2 2 center 1,1633 small 0,51 | medium  | large  | wide 
+2,52 size 2 2 center 65,1665 small 2,52 | medium  | large  | wide 
+0,67 size 2 2 center 1,2145 small 0,67 | medium  | large  | wide 
+16,48 size 2 2 center 513,1537 small 16,48 | medium  | large  | wide 
+0,69 size 2 2 center 1,2209 small 0,69 | medium  | large  | wide 
+0,71 size 2 2 center 1,2273 small 0,71 | medium  | large  | wide 
+2,66 size 2 2 center 65,2113 small 2,66 | medium  | large  | wide 
+16,50 size 2 2 center 513,1601 small 16,50 | medium  | large  | wide 
+12,55 size 2 2 center 385,1761 small 12,55 | medium  | large  | wide 
+18,82 size 2 2 center 577,2625 small 18,82 | medium  | large  | wide 
+22,90 size 2 2 center 705,2881 small 22,90 | medium  | large  | wide 
+28,85 size 2 2 center 897,2721 small 28,85 | medium  | large  | wide 
+14,0 size 2 2 center 449,1 small 14,0 | medium  | large  | wide 
+16,0 size 2 2 center 513,1 small 16,0 | medium  | large  | wide 
+12,5 size 2 2 center 385,161 small 12,5 | medium  | large  | wide 
+18,0 size 2 2 center 577,1 small 18,0 | medium  | large  | wide 
+20,0 size 2 2 center 641,1 small 20,0 | medium  | large  | wide 
+22,0 size 2 2 center 705,1 small 22,0 | medium  | large  | wide 
+24,0 size 2 2 center 769,1 small 24,0 | medium  | large  | wide 
+44,0 size 2 2 center 1409,1 small 44,0 | medium  | large  | wide 
+46,0 size 2 2 center 1473,1 small 46,0 | medium  | large  | wide 
+48,0 size 2 2 center 1537,1 small 48,0 | medium  | large  | wide 
+50,0 size 2 2 center 1601,1 small 50,0 | medium  | large  | wide 
+52,0 size 2 2 center 1665,1 small 52,0 | medium  | large  | wide 
+44,3 size 2 2 center 1409,97 small 44,3 | medium  | large  | wide 
+38,14 size 2 2 center 1217,449 small 38,14 | medium  | large  | wide 
+76,124 size 2 2 center 2433,3969 small 76,124 | medium  | large  | wide 
+72,125 size 2 2 center 2305,4001 small 72,125 | medium  | large  | wide 
+74,123 size 2 2 center 2369,3937 small 74,123 | medium  | large  | wide 
+70,125 size 2 2 center 2241,4001 small 70,125 | medium  | large  | wide 
+74,121 size 2 2 center 2369,3873 small 74,121 | medium  | large  | wide 
+72,123 size 2 2 center 2305,3937 small 72,123 | medium  | large  | wide 
+80,112 size 2 2 center 2561,3585 small 80,112 | medium  | large  | wide 
+walls 0
+searches
+37 mode 3 from 18,101: eabd1f173b3f5545
+37 mode 3 from 82,51: def4e6f6e8f3c215
+37 mode 3 from 8,73: 8c245eedd4d8e806
+37 mode 3 from 73,21: 09741b13bd503e03
+37 mode 3 from 46,7: adb4b8f282ef5c60
+37 mode 3 from 46,119: 63b5223bca4a2b74
+37 mode 3 from 77,93: b0a127027954186f
+37 mode 3 from 14,32: 9d718cdb4a755c63
+66 mode 3 from 18,101: b3c7c52d218a0dfe
+66 mode 3 from 82,51: b197b00898b88472
+66 mode 3 from 8,73: 633ee678b18bf20d
+66 mode 3 from 73,21: 66d5266b850fea94
+66 mode 3 from 46,7: e11eccb371cea824
+66 mode 3 from 46,119: bccd61d36763f00e
+66 mode 3 from 77,93: 4f3d0306f3d23f8c
+66 mode 3 from 14,32: 07232ccdf88fe164

@@ -1,0 +1,847 @@
+answers bwem 1
+map scai/(4)Electric Circuit.scx
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 143b94812ea0d3b2
+tile_areas 128 128
+5*23 0*6 19*14 0*17 31*15 0*7 -7 -9*2 -1 -4 0 22*20 0 4*19
+5*25 0*2 19*18 0*2 -10 0*8 -11 0*2 31*18 0*7 -9 0*2 22*20 0*3 4*18
+5*24 0*4 19*16 0*16 31*16 0*11 22*21 0 4*19
+5*25 0*2 19*18 0*2 -14 0*8 -15 0*2 31*18 0*10 22*20 0*3 4*18
+5*24 0*4 19*16 0*16 31*16 0*11 22*19 0*3 4*19
+5*25 0*2 19*18 0*2 -18 0*8 -21 0*2 31*18 0*10 22*19 -1 0 4*20
+5*24 0*4 19*16 0*16 31*16 0*11 22*14 0*2 22*2 -1 4*2 0 4*19
+5*25 0*2 19*18 0*15 31*17 0*10 22*15 0*2 -1 4*23
+5*24 0*4 19*16 0*5 -27 -29*2 0*2 -28 0*7 31*14 0*11 22*14 0*4 4*23
+5*25 0*2 19*18 0*6 -29 0*11 31*14 0*10 22*15 0 4*25
+5*24 0*4 19*16 -1*2 15 0*18 31*11 0*11 22*14 0*3 4*24
+5*20 -1*4 8 0*2 8 19*16 -1 15*4 0*17 31*11 0*10 22*12 0*4 4*25
+5*20 -1 8*7 -1 19*14 -1*2 15*6 0*14 31*11 0*11 22*10 0*4 4*27
+5*18 -1*3 8*8 19*13 -1*2 15*10 0*11 31*11 0*9 22*10 0*4 4*29
+5*18 -1 8*10 19*5 0*3 19*4 -1 15*13 0*10 -1 31*9 0*10 22*8 0*4 4*31
+5*18 8*11 -1 19*2 0*7 19*2 -1 15*13 0*8 18*3 -1*4 18 -1 31 0*12 22*6 0*4 4*33
+5*18 8*12 19 0*10 15*14 0*5 18*12 0*13 22*4 0*4 4*35
+5*18 8*12 0*12 15*12 -1 18*18 0*12 22*5 0*2 4*36
+0*2 5*15 -1 8*13 0*10 15*13 -1 18*20 0*5 18*3 0*2 22*4 0*3 4*36
+25*2 0 5*12 -1*3 8*12 0*12 15*12 -1 18*23 0 18*3 0*3 22*5 0 4*37
+25*3 0*2 5*2 0 5*7 -1 8*15 0*10 15*13 -1 18*28 0*2 22*4 0*3 4*36
+25*3 0*3 -1 5*5 -1*4 8*14 0*9 15*15 -1 18*27 0*3 22*5 0 4*37
+25*6 -1 5*3 0 8 -1 8*18 0*9 15*14 -1 18*28 0*2 22*4 0*3 4*36
+25*6 -1 5 0*2 8*23 0*6 15*15 -1 18*27 0*3 22*5 0 4*37
+25*8 0*2 8*25 0*5 15*14 -1 18*28 0*2 22*4 0*3 4*36
+25*10 0 8*23 0*5 15*16 -1 18*26 0*3 22*5 0*2 4*29 0*2 4*2 0*2 4
+25*12 0*2 8*21 0*5 15*15 -1 18*27 0 22*8 0 4*22 0*2 4*2 0*9
+25*14 0 8*19 0*5 15*16 -1 18*26 0*3 22*7 -1 33 0 4*19 0*14
+25*13 0*3 8*19 0*5 15*15 -1 18*24 -1*2 9 0*4 22*4 -1*2 33*3 0 4*17 -1 0*6 28*2 0*2 28*2 0
+25*14 0 8*19 0*5 15*14 -1 15 0*9 18*14 -1*2 9*5 0*4 22 -1*2 33*5 0*2 4*14 -1*2 28*2 0*2 28*4 0 28*4
+25*13 0*3 8*18 0*5 15*9 -1*5 13*2 0*7 1*2 -1 18*12 -1 9*9 0*4 33*6 0*3 4*12 -1*2 28*14
+25*14 0 8*18 0 25*4 0 15 -1*6 13*9 0*6 1*4 -1 18*9 -1*2 9*12 0 33*8 0*2 4*11 -1 28*16
+25*13 0*3 8*15 0 25*5 0*3 13*15 0*5 1*5 -1 18*3 0*2 18*3 -1 9*13 0*2 33*7 0*5 4*5 0*2 4 -1 28*17
+25*14 0 8*14 0 25*8 0 13*16 0*6 1*5 -1 0*7 9*14 0 33*6 0*9 4 0*5 28*18
+25*13 0*3 8*11 0 25*9 0*3 13*15 0*5 1*8 0*5 9*13 -32768 0 -32768*3 33*2 0*16 28*19
+25*11 0*4 8*9 0*2 25*10 0*3 13*16 0*6 1*6 0*6 9*13 -32768*5 33 0*18 28*18
+25*12 0 8*9 0*2 25*13 0 13*18 0*4 1*7 0*6 9*13 -32768*5 0*2 9*2 0*14 28*19
+25*11 0*3 8*7 0 25*9 0*2 25*2 -32768*3 0 -32768 13*15 0*6 1*5 0*8 9*20 0*16 28*18
+25*12 0*2 8*5 0 25*9 0*5 25 -32768*5 13*15 0*6 1*7 0*4 9*23 0*14 28*19
+25*3 0*2 25*9 0 8*2 0 25*9 0*4 12*2 0*2 -32768*5 13*14 0*7 1*6 0*6 9*21 0*13 27*2 -1 28*18
+25 0*6 25*18 0*4 12*6 -1 13*19 0*5 1*7 0*6 9*22 0*6 27*2 0*2 27*4 -1 28*17 0
+0*9 25*14 0*4 12*8 -1 13*19 0*6 1*6 0*6 9*21 -1 27*2 0*2 27*10 -1 28*15 0*3
+0*11 25*10 0*4 12*10 -1 13*16 -1 1 0*7 1*6 0*7 9*20 -1 27*16 -1 28*7 0*2 28*2 0*5
+0*13 25*6 0*4 12*12 -1 13*15 -1 1*4 0*6 1*5 0*5 1*2 -1*2 9*18 -1 27*16 -1 28*5 0*11
+0*15 25*2 0*4 12*14 -1 13*13 -1*2 1*7 0*3 1*6 0*3 1*5 -1 9*17 -1*2 27*17 28*3 0*13
+0*19 12*16 -1 13*13 -1 1*26 -1*2 9*15 -1 27*18 0*16
+0*17 12*19 -1 13*12 1*28 -1 9*14 -1 27*18 0*17
+0*18 12*18 -1 13*11 -1 1*29 -1*2 9*11 -1*2 27*17 0*18
+0 -2 0*14 12*20 -1 13*11 1*31 -1*2 9*11 27*17 0*19
+0*3 -39 0*13 12*19 -1 13*10 -1 1*32 -1*2 9*10 27*15 0*21
+0*5 -32 0*11 12*19 0*3 13*7 -1*2 1*34 -1 9*6 0*2 27*15 0*22
+29 0*8 -25 0*8 12*17 0*6 13*4 -1 1*36 -1*2 9*3 0*6 27*12 -1 11*2 0*20
+29*3 0*13 12*17 0*10 -1*2 1*39 -1 0*7 27*13 -1 11*4 0*18
+29*5 0*7 12*22 0*8 1*44 0*7 27*11 -1 11*6 0*17
+29*7 0*6 12*20 0*8 1*46 0*5 27*8 -1*5 11*6 0*15 -13 0
+29*9 0*6 12*18 0*9 1*45 0*6 27*7 -1 11*9 0*14 -12 0*3
+29*11 0*5 12*17 0*7 1*48 0*7 27*4 -1 11*11 0*17
+29*13 0*2 12*18 0*8 1*46 0*10 27*2 -1 11*11 0*16 30
+29*14 -1 12*18 0*7 1*47 0*12 11*13 0*13 30*3
+29*13 -1*2 12*19 0*7 1*46 0*11 11*18 0*7 30*5
+29*13 -1 12*19 0*8 1*46 0*9 11*19 0*6 30*7
+29*12 -1*2 12*20 0*4 1*19 2*2 1*10 3*2 1*19 0*5 11*18 0*6 30*9
+29*12 -1 12*20 -1*2 1*20 2*3 0 1*10 0 3*3 1*21 -1*2 11*16 0*5 30*11
+29*12 -1*2 12*19 -1 1*19 2*3 0*2 1*12 0*2 3*3 1*19 -1*2 11*17 0*2 30*13
+29*12 -1*2 12*19 -1 1*19 0 2*3 0 1*12 0 3*3 0 1*20 -1 11*18 -1 30*13
+29*13 0*2 12*18 -1 1*20 0*2 2*3 1*10 3*3 0*2 1*20 -1 11*19 -1*2 30*12
+29*10 0*6 12*17 0*6 1*17 0*3 1*10 0*3 1*16 0*7 11*20 -1 30*12
+29*9 0*6 12*16 0*10 1*46 0*8 11*20 -1 30*12
+29*6 0*10 12*13 0*12 1*46 0*8 11*20 -1 30*12
+29*5 0*13 12*10 0*13 1*46 0*7 11*20 -1*2 30*12
+29*3 0*13 12*14 0*10 1*48 0*7 11*20 -1 30*12
+29 0*16 12*13 -1 20 0*9 1*46 0*8 11*18 0*3 30*12
+0*17 12*12 -1*2 20*5 0*5 1*46 0*8 11*17 0*5 30*11
+0*17 12*4 -1*8 20*6 0*6 1*46 0*7 11*19 0*6 30*9
+0*16 12*3 -1*2 20*14 0*7 -1*2 1*40 -1*2 0*9 11*17 0*9 30*7
+0*17 12*2 -1 20*15 0*5 10*4 -1 1*38 -1*2 14*3 0*7 11*16 0*12 30*5
+0*19 20*16 0*3 10*7 -1 1*36 -1*2 14*6 0*2 11*20 0*13 30*3
+0*21 20*13 -1 10*10 -1 1*35 -1*2 14*8 -1 11*19 0*16 30
+0*20 20*14 -1 10*11 -1 1*33 -1*2 14*9 -1 11*20 0*16
+0*17 -23 0 20*15 -1 10*11 -1*3 1*30 -1*2 14*10 -1 11*19 0*17
+0*14 -26 0*2 20*17 -1 10*13 -1 1*29 -1*2 14*11 -1 11*20 0*16
+0*12 -42 0*5 20*14 -1*3 10*14 -1 1*27 -1*2 14*12 -1 11*21 -35 0*14
+0*10 -36 0*6 20*14 -1*2 10*16 -1 1*7 0*2 1*10 0*2 1*5 -1*2 14*13 -1 11*19 0*2 -35 0*14
+0*4 -45 0*2 -43*2 0*6 20*16 -1 10*18 -1 1*4 0*7 1*5 0*6 1*2 -1*2 14*14 -1 11*16 0*2 26*4 0 -44 0*12
+0*2 -41 0*10 24 -1 20*15 -1*2 10*19 -1*2 0*8 1*6 0*8 -1 14*15 -1 11*15 0 26*8 0 -40 0*10
+-34 0*10 24*4 -1 20*15 -1 10*22 0*7 1*5 0*8 16 -1*2 14*14 -1 11*12 0*2 26*12 0*10
+0*5 24*2 0*2 24*6 -1*2 20*14 -1 10*23 0*6 1*6 0*6 16*4 -1*4 14*11 -1 11*10 0 26*16 0 -30 0*4 -31 0
+0*3 24*14 -1*2 20*10 0*2 10*24 0*6 1*6 0*6 16*8 -1 14*10 -1 11*8 0 26*9 0*2 26*9 0 -24*2 0 26*2
+0 24*18 20*4 0*2 20*2 0*6 10*22 0*5 1*7 0*5 16*9 -1*2 14*5 -32768*4 0 11*6 0 26*9 0*6 26*13
+24*18 -1 20*2 0*13 10*21 0*6 1*6 0*6 16*10 -1*5 -32768*5 26 0 11*2 0 26*9 0*4 6*2 0*4 26*11
+24*19 0*14 10*23 0*5 1*6 0*5 16*16 -32768 0 -32768*3 26*12 0*4 6*6 0 26*12
+24*18 0*16 10*3 0 -32768*4 10*13 0*6 1*5 0*7 16*17 0*2 26*11 0*4 6*7 0*3 26*11
+24*19 0*15 -1 0 34 -32768*5 10*13 0*6 1*7 0*4 16*18 0*2 26*9 0*4 6*9 0*2 26*12
+24*18 0*15 34*4 -32768*3 0 -32768 10*13 0*5 -1*2 1*5 0*6 16*16 0*2 26*8 0*4 6*10 0*2 26*13
+24*19 0*12 34*7 0*2 10*12 -1*2 17 0*3 17*3 -1 1*5 0*6 16*15 0*3 26*6 0*4 6*11 0*3 26*13
+24*18 0*5 7*2 0*6 34*7 0*2 10*11 -1*2 17*8 -1 1*5 0*6 16*16 0 26*5 0*4 6*14 0 26*14
+24*17 -1 7 0*2 7*6 0*4 34*6 0*3 10*10 -1*2 17*9 -1 1*3 0*8 16*15 0*3 26*2 0*4 6*15 0*3 26*13
+24*16 -1*2 7*10 0*3 34*7 0*2 10*9 -1*2 17*10 -1*2 0*11 16*15 0*6 6*18 0 26*14
+24*15 -1*2 7*11 0*3 34*7 -1 23 0 10*7 -1*2 17*18 0*5 16*16 0*4 6*19 0*3 26*13
+24*3 0 24*5 0*2 24*4 -1 7*13 0*4 34*5 -1 23*3 0 10*4 -1*2 17*19 -1 16*20 0*5 6*19 0 26*14
+0 24*2 0*2 24 0*7 24 -1 7*16 0*4 34*3 -1 23*5 0 10 -1*2 17*19 -1 16*20 0*5 6*19 0*3 26*13
+0*14 7*19 0*4 34 -1 23*4 0*3 17*21 -1 16*21 0*5 6*19 0*4 26*11
+0*9 7*2 0*2 7*22 0*4 23*5 0 17*22 -1 16*20 0*5 6*22 0*4 26*9
+7 0*2 7*2 0*2 7*29 0*3 23*4 0*3 17*21 -1 16*21 0*5 6*23 0*3 26*8
+7*36 0*3 23*5 0 17*22 -1 16*20 0*6 6*24 0 -1 26*8
+7*37 0*2 23*4 0*3 17*20 -1 16*22 0*6 6*22 0 6*2 -1 26*2 0*2 26*3
+7*36 0*3 23*5 0 17*21 -1 16*21 0*9 6*24 -1 0*2 26*4
+7*37 0*2 23*4 0*3 17*21 -1 16*20 0*10 6*23 0*4 26*3
+7*36 0*3 23*5 0 17*4 0*2 17*16 -1 16*19 0*10 6*26 0*4 26
+7*37 0 23*5 0*10 17*14 -1 16*18 0*12 6*27 0*3
+7*36 0*3 23*5 0*8 -16 17*14 -1 16*19 0*4 -17*2 0*4 6*30 0
+7*36 0*2 23*5 0*9 -22 0*2 17*12 0*6 16*13 0*5 -17*2 0*5 6*30
+7*35 0 23*8 0*6 -33 0*5 17*9 0*8 16*13 -1 0*10 -1 6*30
+7*32 0*2 23*9 0*12 32 -1 32 -1*4 17 0*11 16*11 -1*2 21*2 0*6 21*2 -1*2 6*29
+7*30 0*2 23*9 0*12 32*8 -1 32*2 0*11 16*10 -1 21*12 -1 6*29
+7*28 0*2 23*12 0*9 32*13 -8*2 0*10 16*9 -1 21*12 -1 6*29
+7*27 0 23*13 0*11 32*11 0*2 -8 0*11 16*8 -1 21*12 -1*2 6*28
+7*25 0 23*16 0*9 32*11 0*17 16*6 -1 21*13 -1 6 0*2 6*25
+7*24 0*3 23*14 0*11 32*11 0*18 16*3 -1*2 21*14 0*4 6*24
+7*22 0 7 0*3 23*15 0*9 32*14 0*18 16 -1 21*16 0*2 6*25
+7*24 0*3 23*14 0*11 32*15 0*17 21*16 0*4 6*24
+7*19 0 7*3 -1*2 23*17 0*9 32*17 0*3 -5 0*8 -6 0*2 21*18 0*2 6*25
+7*20 0*2 -1 23*18 0*11 32*16 0*16 21*16 0*4 6*24
+7*20 0*2 23*20 0*9 32*18 0*2 -19 0*8 -20 0*2 21*18 0*2 6*25
+7*19 0 23*21 0*11 32*16 0*16 21*16 0*4 6*24
+7*18 0*3 23*20 0*10 32*18 0*2 -37 0*8 -38 0*2 21*18 0*2 6*25
+0*5 7*14 0*2 23*20 0*11 32*16 0*16 21*16 0*4 6*19 0*5
+0*128
+areas 34
+1 top 255,255 mini_tiles 26481 group 1 box 34,30 94,96
+2 top 231,260 mini_tiles 93 group 2 box 53,61 58,65
+3 top 280,260 mini_tiles 93 group 3 box 69,61 74,65
+4 top 468,59 mini_tiles 13029 group 1 box 91,0 127,33
+5 top 53,42 mini_tiles 7109 group 1 box 0,0 24,23
+6 top 457,466 mini_tiles 12468 group 1 box 93,89 127,126
+7 top 41,455 mini_tiles 12271 group 1 box 0,95 36,126
+8 top 84,80 mini_tiles 6078 group 1 box 10,11 34,39
+9 top 333,172 mini_tiles 5256 group 1 box 72,28 94,51
+10 top 174,335 mini_tiles 5752 group 1 box 31,75 55,100
+11 top 417,271 mini_tiles 8937 group 1 box 92,51 115,89
+12 top 94,244 mini_tiles 8557 group 1 box 12,39 35,75
+13 top 181,176 mini_tiles 4596 group 1 box 36,30 55,51
+14 top 334,331 mini_tiles 2560 group 1 box 76,75 91,88
+15 top 197,92 mini_tiles 4122 group 1 box 39,10 54,31
+16 top 315,419 mini_tiles 7672 group 1 box 67,85 89,119
+17 top 243,423 mini_tiles 4904 group 1 box 45,94 67,113
+18 top 267,89 mini_tiles 5877 group 1 box 55,15 82,32
+19 top 148,27 mini_tiles 3735 group 1 box 27,0 44,16
+20 top 112,320 mini_tiles 3508 group 1 box 15,71 35,89
+21 top 361,482 mini_tiles 3263 group 1 box 83,113 100,126
+22 top 374,25 mini_tiles 4581 group 1 box 84,0 107,29
+23 top 138,482 mini_tiles 4254 group 1 box 20,98 43,126
+24 top 46,370 mini_tiles 3739 group 1 box 0,84 18,100
+25 top 24,125 mini_tiles 4920 group 1 box 0,19 37,44
+26 top 487,384 mini_tiles 4908 group 1 box 90,83 127,108
+27 top 397,193 mini_tiles 3554 group 1 box 91,39 111,57
+28 top 485,143 mini_tiles 3724 group 1 box 109,28 127,44
+29 top 24,245 mini_tiles 2897 group 1 box 0,51 13,71
+30 top 487,270 mini_tiles 2835 group 1 box 115,57 127,77
+31 top 280,24 mini_tiles 3256 group 1 box 59,0 76,15
+32 top 229,486 mini_tiles 2863 group 1 box 51,113 68,126
+33 top 374,123 mini_tiles 533 group 1 box 89,27 97,35
+34 top 137,386 mini_tiles 650 group 1 box 31,92 37,101
+choke_points 43
+0 areas 1 9 ends 336,209 316,190 296,172
+1 areas 1 10 ends 171,298 190,318 208,337
+2 areas 1 11 ends 379,263 381,255 381,248
+3 areas 1 12 ends 137,248 133,255 136,263
+4 areas 1 13 ends 175,209 194,189 212,168
+5 areas 1 14 ends 340,298 320,317 301,336
+6 areas 1 17 ends 248,389 246,382 243,373
+7 areas 1 18 ends 257,120 260,126 264,133
+8 areas 4 22 ends 418,28 422,25 425,23
+9 areas 4 28 ends 458,115 449,122 440,129
+10 areas 5 8 ends 48,89 71,66 95,45
+11 areas 5 25 ends 27,95 27,90 26,86
+12 areas 6 21 ends 399,469 395,460 390,451
+13 areas 6 26 ends 479,418 482,422 484,425
+14 areas 7 23 ends 98,484 94,486 91,489
+15 areas 7 24 ends 56,401 64,394 71,384
+16 areas 8 19 ends 111,46 115,55 120,64
+17 areas 9 18 ends 327,114 311,121 295,131
+18 areas 9 27 ends 379,164 373,181 367,200
+19 areas 10 17 ends 215,375 199,390 184,401
+20 areas 10 20 ends 138,308 131,327 125,348
+21 areas 11 14 ends 369,351 367,331 365,310
+22 areas 11 27 ends 395,231 409,218 422,204
+23 areas 11 30 ends 458,256 461,270 461,283
+24 areas 12 13 ends 140,160 144,180 144,199
+25 areas 12 20 ends 123,286 99,294 76,303
+26 areas 12 29 ends 51,259 50,246 55,232
+27 areas 13 15 ends 160,125 187,124 215,119
+28 areas 14 16 ends 351,358 326,350 302,341
+29 areas 15 18 ends 224,115 217,91 219,68
+30 areas 15 19 ends 181,40 173,51 166,63
+31 areas 16 17 ends 273,396 267,420 272,443
+32 areas 16 21 ends 336,477 341,463 346,451
+33 areas 17 32 ends 247,456 236,452 224,452
+34 areas 18 31 ends 287,63 275,61 262,58
+35 areas 20 24 ends 57,336 68,348 74,359
+36 areas 22 33 ends 362,119 367,114 371,110
+37 areas 23 34 ends 152,405 154,399 155,394
+38 areas 27 28 ends 448,179 442,168 435,156
+39 areas 33 9 ends 354,142 354,142 354,142 pseudo blocked
+40 areas 25 13 ends 150,154 150,154 150,154 pseudo blocked
+41 areas 16 26 ends 362,358 362,358 362,358 pseudo blocked
+42 areas 34 10 ends 158,370 158,370 158,370 pseudo blocked
+choke_point_distances
+0: 7d17eb95bebd91ac
+1: 5854fec8845f8cb8
+2: 86c409b14ab42361
+3: 24a8b1eecece2d96
+4: ac8058114abe7663
+5: 8080e80b35a0aead
+6: 64aa742bb4cf44fe
+7: 3ea7215cc01c9de0
+8: 3e3ecfb686ad6c8c
+9: 0bc37c96a7c1f747
+10: fcefe85381e57c01
+11: 03fb2e8a1063b958
+12: 67dc0fe1c51f3657
+13: 61e195bbc7878807
+14: 70322e1b4c8f22b8
+15: 6b594c88e340d925
+16: 7cbc1710ab298599
+17: c4cad68252e875df
+18: 50ca57c177cfb3b8
+19: 440a8ad5a0f0a547
+20: a28277a198d63258
+21: 63adc048782fe654
+22: c949281dc842c607
+23: 96d074e60f09002d
+24: 932da42b31dd4865
+25: 15eaa047e5f54258
+26: 3b2b0061ae080f2b
+27: a6386912b404b59d
+28: dc6cac3d9226c12a
+29: feb84ab137bcb6dc
+30: 68e8ce81b85dc3f8
+31: d67bfab93b73388a
+32: b5eab467780ef12d
+33: b75ec4ab89a1578c
+34: 3a6e4d3c4050f672
+35: 0f45b1b736a1d957
+36: a2d09fccac32acb3
+37: 0ce504a443f6e5ee
+38: c09234f9c3eeb38d
+39: 721247aea4f2c927
+40: 01462200bbd81dd9
+41: f1b3fe764570b302
+42: 35729a20ff239e95
+choke_point_paths
+0: ac1b4c686b1b4809
+1: 9971f6c272e9b271
+2: d8591dccf676a59b
+3: c733a11566978039
+4: 539aa6495095f750
+5: 5d9ba39ab94386f9
+6: 3abf47afc218d8dc
+7: 4ae904b123530ea5
+8: 20febf8582c0c6de
+9: 7de70815c2c8a9e4
+10: d5455b63d137c967
+11: 4538588947fcde65
+12: 77401f09ba1053ad
+13: 35f07c751d84602e
+14: b9aad1e93d0d7cbe
+15: 5f72b341bbf8e28a
+16: 1d51c79a665de296
+17: 2505999a0fb92395
+18: 90f2ed8973a41e07
+19: dc5ecdd81395c55d
+20: d087d3303dd924e1
+21: ba81d9fb481fc6e8
+22: 2032acd8834ca1e4
+23: aad9bcc5bd28c486
+24: ee3318676fb6caac
+25: bd0e001361cd0291
+26: 20732d255d94e820
+27: 78639bdfdfec9b1a
+28: dcb6d01939bb3c17
+29: e63324feb94a5b9f
+30: 2d826b0edd5157a3
+31: 5b2678833b713d4d
+32: 9d701a88ae14dfe8
+33: bceed5a7eaba5d32
+34: afcbd6cd45c0531c
+35: 52246511bb487ac0
+36: b4098cada2e87b99
+37: 45b718a92d3920ef
+38: 91df4cf69c07b7a7
+39: e1faafed0c925303
+40: 8f451711b8587c5f
+41: 588dcfb3b65e6192
+42: 2889e4e666509a00
+bases 16
+area 4 location 117,7 starting minerals 21 26 30 32 34 36 38 40 42 geysers 17
+area 5 location 7,7 starting minerals 18 22 27 31 33 35 37 39 41 geysers 11
+area 6 location 117,119 starting minerals 162 164 166 168 170 173 177 181 186 geysers 160
+area 7 location 7,119 starting minerals 161 163 165 167 169 171 174 178 182 geysers 159
+area 19 location 33,6 minerals 4 5 12 13 14 19 23 28 geysers 29
+area 21 location 91,119 minerals 180 185 193 194 195 196 199 200 geysers 172
+area 22 location 91,5 minerals 2 3 8 9 10 geysers 
+area 23 location 32,119 minerals 187 188 189 197 198 geysers 
+area 24 location 7,92 minerals 128 133 148 149 151 153 155 157 geysers 109
+area 25 location 6,29 minerals 43 44 47 49 50 geysers 
+area 26 location 118,94 minerals 150 152 154 156 158 geysers 
+area 28 location 117,34 minerals 45 46 48 51 62 63 82 83 geysers 92
+area 29 location 7,59 minerals 93 94 95 97 99 101 103 geysers 96
+area 30 location 117,66 minerals 98 100 102 105 106 107 108 geysers 104
+area 31 location 66,5 minerals 6 7 15 16 20 24 25 geysers 1
+area 32 location 58,119 minerals 175 176 179 183 184 190 192 geysers 191
+destroyed 52
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 143b94812ea0d3b2
+tile_areas b9145b5229cc6ce1
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 53
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 143b94812ea0d3b2
+tile_areas b9145b5229cc6ce1
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 54
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 143b94812ea0d3b2
+tile_areas b9145b5229cc6ce1
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 55
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 143b94812ea0d3b2
+tile_areas b9145b5229cc6ce1
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 56
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 143b94812ea0d3b2
+tile_areas b9145b5229cc6ce1
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 57
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 143b94812ea0d3b2
+tile_areas b9145b5229cc6ce1
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 58
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 143b94812ea0d3b2
+tile_areas b9145b5229cc6ce1
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 59
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 143b94812ea0d3b2
+tile_areas b9145b5229cc6ce1
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 60
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 143b94812ea0d3b2
+tile_areas b9145b5229cc6ce1
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 61
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 909be930bb1d5f3e
+tile_areas 1c06e993e382a4ed
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 68
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 909be930bb1d5f3e
+tile_areas 1c06e993e382a4ed
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 69
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 909be930bb1d5f3e
+tile_areas 1c06e993e382a4ed
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 70
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 909be930bb1d5f3e
+tile_areas 1c06e993e382a4ed
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 71
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 909be930bb1d5f3e
+tile_areas 1c06e993e382a4ed
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 72
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 909be930bb1d5f3e
+tile_areas 1c06e993e382a4ed
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 73
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 909be930bb1d5f3e
+tile_areas 1c06e993e382a4ed
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 74
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 909be930bb1d5f3e
+tile_areas 1c06e993e382a4ed
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 75
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 909be930bb1d5f3e
+tile_areas 1c06e993e382a4ed
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 76
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 909be930bb1d5f3e
+tile_areas 1c06e993e382a4ed
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 77
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 8925535a4e7871d6
+tile_areas 6185b3e68f16cd09
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 118
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 8925535a4e7871d6
+tile_areas 6185b3e68f16cd09
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 119
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 8925535a4e7871d6
+tile_areas 6185b3e68f16cd09
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 120
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 8925535a4e7871d6
+tile_areas 6185b3e68f16cd09
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 121
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 8925535a4e7871d6
+tile_areas 6185b3e68f16cd09
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 122
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 8925535a4e7871d6
+tile_areas 6185b3e68f16cd09
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 123
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 8925535a4e7871d6
+tile_areas 6185b3e68f16cd09
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 124
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 8925535a4e7871d6
+tile_areas 6185b3e68f16cd09
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 125
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 8925535a4e7871d6
+tile_areas 6185b3e68f16cd09
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 126
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 8925535a4e7871d6
+tile_areas 6185b3e68f16cd09
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 127
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 5f51c484e030556a
+tile_areas 70baa29b9ab316bd
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 134
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 5f51c484e030556a
+tile_areas 70baa29b9ab316bd
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 135
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 5f51c484e030556a
+tile_areas 70baa29b9ab316bd
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 136
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 5f51c484e030556a
+tile_areas 70baa29b9ab316bd
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 137
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 5f51c484e030556a
+tile_areas 70baa29b9ab316bd
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 138
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 5f51c484e030556a
+tile_areas 70baa29b9ab316bd
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 139
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 5f51c484e030556a
+tile_areas 70baa29b9ab316bd
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 140
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 5f51c484e030556a
+tile_areas 70baa29b9ab316bd
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 141
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 5f51c484e030556a
+tile_areas 70baa29b9ab316bd
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 142
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas 5f51c484e030556a
+tile_areas 70baa29b9ab316bd
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 143
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas e68019ba3552a1aa
+tile_areas 8fcf2fcbcd6d737d
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 4fcfe4e8eb664a49
+destroyed 2
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas e68019ba3552a1aa
+tile_areas 8fcf2fcbcd6d737d
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 28e58645d4bebf9b
+destroyed 3
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas e68019ba3552a1aa
+tile_areas 8fcf2fcbcd6d737d
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 0096815b307181a8
+destroyed 4
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas e68019ba3552a1aa
+tile_areas 8fcf2fcbcd6d737d
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 73a54b7b39a06bbc
+destroyed 5
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas e68019ba3552a1aa
+tile_areas 8fcf2fcbcd6d737d
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 fc1dcb062e6bf8a9
+destroyed 6
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas e68019ba3552a1aa
+tile_areas 8fcf2fcbcd6d737d
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 c45de9e93fd9763f
+destroyed 7
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas e68019ba3552a1aa
+tile_areas 8fcf2fcbcd6d737d
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 90b8ad3c99b8f368
+destroyed 8
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas e68019ba3552a1aa
+tile_areas 8fcf2fcbcd6d737d
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 001feda0a21cd470
+destroyed 9
+max_altitude 603
+bases_found 1
+mini_tile_altitudes 001630a46882a649
+mini_tile_areas e68019ba3552a1aa
+tile_areas 8fcf2fcbcd6d737d
+areas 34 1cf8b93c5e7489a0
+choke_points 43 50fb45f9543e021e
+choke_point_distances 4cdad435dc531cfd
+choke_point_paths 7d93e33570f33f0f
+bases 16 8de29bc57e044849

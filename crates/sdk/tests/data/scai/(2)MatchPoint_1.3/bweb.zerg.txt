@@ -1,0 +1,67 @@
+answers bweb 1
+map scai/(2)MatchPoint_1.3.scx
+race 0
+used 212 ce54cd3bfa139be5
+reserved 906 a9f3f7edf28d66a5
+used at stage 0 212 ce54cd3bfa139be5
+reserved at stage 0 212 484cd24b515f61e5
+used at stage 1 212 ce54cd3bfa139be5
+reserved at stage 1 663 ad5fe1d50dd5fd64
+used at stage 2 212 ce54cd3bfa139be5
+reserved at stage 2 725 e75b31a568879324
+placeable 156 5257 03a8de3e020831c4
+placeable 109 4778 fe5cab999e146545
+placeable 160 3911 578e18d53179bce4
+placeable 142 4408 9f5db2445a3e1085
+placeable 106 3023 03b7acbe20711684
+placeable 131 3023 03b7acbe20711684
+starting_main 8,112
+starting_natural 8,80
+stations 10
+100,14 main choke 0 centroid 3436,481 small 101,17 medium 103,19 angle 0.000000000 defenses 98,10 101,12 104,10 104,12 104,15 angle_bits 0000000000000000
+8,112 main choke 1 centroid 134,3614 small 8,109 medium 5,108 angle 3.141592654 defenses 6,110 6,113 12,108 angle_bits 400921fb54442d18
+100,46 natural choke 23 centroid 3132,1394 small - medium - angle 5.497787144 defenses 98,44 98,47 101,44 angle_bits 4015fdbbe9bba775
+8,80 natural choke 21 centroid 456,2734 small - medium - angle 3.141592654 defenses 9,83 12,80 12,83 angle_bits 400921fb54442d18
+101,118 choke - centroid 3472,3858 small - medium - angle 0.000000000 defenses 102,121 105,118 105,121 angle_bits 0000000000000000
+7,7 choke - centroid 108,254 small - medium - angle 0.000000000 defenses 5,3 5,5 5,8 8,5 11,3 angle_bits 0000000000000000
+6,50 choke - centroid 186,1482 small - medium - angle 0.000000000 defenses 4,48 4,51 7,48 angle_bits 0000000000000000
+102,75 choke - centroid 3397,2613 small - medium - angle 0.000000000 defenses 103,78 106,75 106,78 angle_bits 0000000000000000
+65,6 choke 26 centroid 1972,182 small - medium - angle 6.283185307 defenses 63,2 63,4 63,7 66,4 69,2 angle_bits 401921fb54442d18
+43,119 choke 18 centroid 1612,3914 small - medium - angle 3.141592654 defenses 44,122 47,119 47,122 angle_bits 400921fb54442d18
+blocks 17
+8,116 size 4 2 center 258,3712 small  | medium  | large  | wide 8,116
+13,112 size 3 2 center 417,3584 small  | medium 13,112 | large  | wide 
+13,110 size 3 2 center 417,3520 small  | medium 13,110 | large  | wide 
+13,114 size 3 2 center 417,3648 small  | medium 13,114 | large  | wide 
+12,116 size 3 2 center 385,3712 small  | medium 12,116 | large  | wide 
+8,118 size 3 2 center 257,3776 small  | medium 8,118 | large  | wide 
+10,109 size 2 2 center 321,3489 small 10,109 | medium  | large  | wide 
+104,24 size 4 3 center 3330,768 small  | medium  | large 104,24 | wide 
+104,28 size 4 3 center 3330,896 small  | medium  | large 104,28 | wide 
+99,24 size 4 3 center 3170,768 small  | medium  | large 99,24 | wide 
+99,28 size 4 3 center 3170,896 small  | medium  | large 99,28 | wide 
+98,20 size 4 3 center 3138,640 small  | medium  | large 98,20 | wide 
+5,101 size 4 3 center 162,3232 small  | medium  | large 5,101 | wide 
+5,97 size 4 3 center 162,3104 small  | medium  | large 5,97 | wide 
+10,101 size 4 3 center 322,3232 small  | medium  | large 10,101 | wide 
+1,93 size 4 3 center 34,2976 small  | medium  | large 1,93 | wide 
+15,102 size 4 3 center 482,3264 small  | medium  | large 15,102 | wide 
+walls 1
+angle 3.141592654 small  | medium 3,75 | large 6,74 | openings 10,76 11,76 12,76 13,76 | defenses 0: 2,78 2,80 4,78 4,80 6,78 6,80 8,78 10,78 12,78 12,80 14,78 / 1: 6,78 8,78 10,78 / 2: 2,78 4,78 12,78 14,78 / 3: 2,80 4,80 6,80 12,80 | choke 21 area 12 angle_bits 400921fb54442d18
+searches
+37 mode 3 from 100,14: fc14c200b3a645d7
+37 mode 3 from 8,112: d5822ac0ac5ba951
+37 mode 3 from 101,118: 6207b2d5f3002026
+37 mode 3 from 7,7: 3b3c5d4681f15540
+37 mode 3 from 8,80: dc539184452ccf58
+37 mode 3 from 6,50: 6990ff565d4b3c84
+37 mode 3 from 100,46: fca7380a685d6dd8
+37 mode 3 from 102,75: b922532223186d6a
+66 mode 3 from 100,14: 9a07e53ea21aadf6
+66 mode 3 from 8,112: 9b4e27b6ef7a7424
+66 mode 3 from 101,118: bcfaa72d9bb42b85
+66 mode 3 from 7,7: 1bdc4f051ee94447
+66 mode 3 from 8,80: 88b8274778cb6e19
+66 mode 3 from 6,50: 90329b4bd83a6e45
+66 mode 3 from 100,46: 42cdd9887b7869ce
+66 mode 3 from 102,75: a0d0c7ddd1724029
