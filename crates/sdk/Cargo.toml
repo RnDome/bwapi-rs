@@ -21,4 +21,4 @@ include = [
 ]
 
 [dependencies]
-bwapi = { path = "../bwapi" }
+bwapi = { version = "0.3.0", path = "../bwapi" }
