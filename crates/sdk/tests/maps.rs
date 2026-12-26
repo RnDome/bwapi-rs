@@ -406,6 +406,12 @@ fn tiles<'a>(ts: impl IntoIterator<Item = &'a TilePosition>) -> String {
         .join(" ")
 }
 
+/// Bits of the angle round-tripped through the printed 9 digits: the text
+/// matches the C++ side, and the last libm bit must not reach the answers.
+fn angle_bits(value: f64) -> u64 {
+    format!("{value:.9}").parse::<f64>().unwrap().to_bits()
+}
+
 /// BWEB on `bwem` as the race of `start`: the answer of what does not depend
 /// on the race, if `shared`; the answer of the layout of the race; the case of
 /// its properties.
@@ -589,7 +595,7 @@ fn bweb_own(
             slot(s.medium_slot()),
             s.defense_angle(),
             tiles(s.defenses()),
-            s.defense_angle().to_bits()
+            angle_bits(s.defense_angle())
         )
         .unwrap();
     }
@@ -633,7 +639,7 @@ fn bweb_own(
             defenses.join(" / "),
             w.choke_point().index(),
             w.area().get(),
-            w.defense_angle().to_bits()
+            angle_bits(w.defense_angle())
         )
         .unwrap();
     }

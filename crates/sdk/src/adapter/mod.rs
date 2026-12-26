@@ -36,7 +36,7 @@ pub fn map_input(cx: Context<'_, '_>) -> MapInput {
     let game = cx.game();
     let (width, height) = (game.map_width(), game.map_height());
 
-    let neutrals = game
+    let mut neutrals: alloc::vec::Vec<_> = game
         .static_neutral_units()
         .iter(cx)
         .map(|unit| NeutralInput {
@@ -48,6 +48,18 @@ pub fn map_input(cx: Context<'_, '_>) -> MapInput {
             initial_resources: unit.initial_resources(),
         })
         .collect();
+    // The raw order of the static neutrals is nondeterministic, and BWEM's
+    // MapImpl::ProcessBlockingNeutrals and MapImpl::InitializeNeutrals methods
+    // are sensitive to it where neutrals share a tile or overlap, so we sort
+    // by the same key as the C++ side: (x, y, type) of the initial tile.
+    // [bot_cpp/BWEM/src/mapImpl.cpp:218-229]
+    neutrals.sort_by_key(|n| {
+        (
+            n.initial_tile_position.x,
+            n.initial_tile_position.y,
+            n.initial_type.id(),
+        )
+    });
 
     MapInput {
         walkable: Grid::from_fn(width * 4, height * 4, |w: WalkPosition| game.is_walkable(w)),

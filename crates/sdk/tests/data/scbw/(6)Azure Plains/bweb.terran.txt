@@ -18,18 +18,18 @@ placeable 131 3408 04625c18d35033e5
 starting_main 94,87
 starting_natural 69,68
 stations 12
-116,47 main choke 18 centroid 3953,1468 small 120,48 medium - angle 5.497787144 defenses 117,45 120,45 angle_bits 4015fdbbe9bba775
-94,87 main choke 6 centroid 2894,2748 small 98,88 medium - angle 3.926990817 defenses 92,85 92,88 95,85 angle_bits 400f6a7a2955385e
-30,6 main choke 2 centroid 1201,323 small 34,7 medium - angle 7.068583471 defenses 31,9 34,9 angle_bits 401c463abeccb2bb
-8,47 main choke 10 centroid 181,1664 small 12,48 medium - angle 2.356194490 defenses 6,47 6,50 9,50 9,54 15,54 angle_bits 4002d97c7f3321d2
-94,6 main choke 15 centroid 2894,323 small 98,7 medium - angle 7.068583471 defenses 92,6 92,9 95,9 angle_bits 401c463abeccb2bb
-30,87 main choke 16 centroid 1198,2744 small 34,88 medium - angle 4.712388980 defenses 31,85 34,85 angle_bits 4012d97c7f3321d2
-89,49 natural choke 8 centroid 2736,1694 small 93,50 medium - angle 4.712388980 defenses 87,49 87,52 90,52 angle_bits 4012d97c7f3321d2
-69,68 natural choke 8 centroid 2084,2294 small 73,69 medium - angle 3.141592654 defenses 67,68 67,71 70,71 angle_bits 400921fb54442d18
-62,29 natural choke 4 centroid 2224,898 small 66,30 medium - angle 7.068583471 defenses 63,27 66,27 angle_bits 401c463abeccb2bb
-35,48 natural choke 7 centroid 1360,1510 small 39,49 medium - angle 7.853981634 defenses 36,46 39,46 angle_bits 401f6a7a2955385e
-117,22 natural choke 13 centroid 3984,830 small 121,23 medium - angle 1.963495408 defenses 118,25 121,25 angle_bits 3fff6a7a2955385e
-8,71 natural choke 11 centroid 140,2354 small 12,72 medium - angle 2.356194490 defenses 6,69 6,72 9,69 angle_bits 4002d97c7f3321d2
+116,47 main choke 18 centroid 3953,1468 small 120,48 medium - angle 5.497787144 defenses 117,45 120,45 angle_bits 4015fdbbe9bf65a0
+94,87 main choke 6 centroid 2894,2748 small 98,88 medium - angle 3.926990817 defenses 92,85 92,88 95,85 angle_bits 400f6a7a2955a898
+30,6 main choke 2 centroid 1201,323 small 34,7 medium - angle 7.068583471 defenses 31,9 34,9 angle_bits 401c463abed3f6f4
+8,47 main choke 10 centroid 181,1664 small 12,48 medium - angle 2.356194490 defenses 6,47 6,50 9,50 9,54 15,54 angle_bits 4002d97c7f2c85f0
+94,6 main choke 15 centroid 2894,323 small 98,7 medium - angle 7.068583471 defenses 92,6 92,9 95,9 angle_bits 401c463abed3f6f4
+30,87 main choke 16 centroid 1198,2744 small 34,88 medium - angle 4.712388980 defenses 31,85 34,85 angle_bits 4012d97c7f2c85f0
+89,49 natural choke 8 centroid 2736,1694 small 93,50 medium - angle 4.712388980 defenses 87,49 87,52 90,52 angle_bits 4012d97c7f2c85f0
+69,68 natural choke 8 centroid 2084,2294 small 73,69 medium - angle 3.141592654 defenses 67,68 67,71 70,71 angle_bits 400921fb54524550
+62,29 natural choke 4 centroid 2224,898 small 66,30 medium - angle 7.068583471 defenses 63,27 66,27 angle_bits 401c463abed3f6f4
+35,48 natural choke 7 centroid 1360,1510 small 39,49 medium - angle 7.853981634 defenses 36,46 39,46 angle_bits 401f6a7a2955a898
+117,22 natural choke 13 centroid 3984,830 small 121,23 medium - angle 1.963495408 defenses 118,25 121,25 angle_bits 3fff6a7a29334c80
+8,71 natural choke 11 centroid 140,2354 small 12,72 medium - angle 2.356194490 defenses 6,69 6,72 9,69 angle_bits 4002d97c7f2c85f0
 blocks 175
 83,71 size 3 2 center 2657,2272 defensive small  | medium 83,71 | large  | wide 
 101,87 size 10 6 center 3237,2784 small 109,88 109,91 | medium  | large 101,87 101,90 105,87 105,90 | wide 
@@ -207,7 +207,7 @@ blocks 175
 32,80 size 3 2 center 1025,2560 small  | medium 32,80 | large  | wide 
 29,80 size 3 2 center 929,2560 small  | medium 29,80 | large  | wide 
 walls 1
-angle 3.141592654 small  | medium 64,63 67,63 | large 70,62 | openings  | defenses 0: 67,66 67,68 69,66 71,66 73,66 75,66 75,68 / 1: 67,66 69,66 71,66 / 2: 73,66 75,66 / 3: 67,68 75,68 | choke 8 area 3 angle_bits 400921fb54442d18
+angle 3.141592654 small  | medium 64,63 67,63 | large 70,62 | openings  | defenses 0: 67,66 67,68 69,66 71,66 73,66 75,66 75,68 / 1: 67,66 69,66 71,66 / 2: 73,66 75,66 / 3: 67,68 75,68 | choke 8 area 3 angle_bits 400921fb54524550
 searches
 37 mode 3 from 62,29: 58c1a259cd356482
 37 mode 3 from 116,47: c1874ffb8ea495ef
